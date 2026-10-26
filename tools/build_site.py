@@ -27,6 +27,16 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_FILE = os.path.join(ROOT_DIR, "data", "listings.json")
 BLOG_FILE = os.path.join(ROOT_DIR, "data", "blog.json")
 
+# Favicons. Google Search needs a square icon at a stable, crawlable URL that
+# is linked from the page head — without it the result shows a blank globe.
+# Deliberately un-versioned: Google and browsers cache favicons by URL, so the
+# path should stay put. Regenerate the files with tools/make_favicons.py.
+ICONS = ('<link rel="icon" href="/favicon.ico" sizes="any" />\n'
+         '<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />\n'
+         '<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />\n'
+         '<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />\n'
+         '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />')
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
          '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:'
@@ -200,6 +210,7 @@ def head(title, desc, root, page_js="", extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}" />{seo}
+{ICONS}
 {FONTS}
 <link rel="stylesheet" href="{root}assets/css/site.css?v={v}" />
 <script defer src="{root}assets/js/site.js?v={v}"></script>
