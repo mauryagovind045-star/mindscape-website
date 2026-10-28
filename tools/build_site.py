@@ -119,6 +119,33 @@ def abs_url(site, path=""):
     return site["website_url"].rstrip("/") + "/" + path.lstrip("/")
 
 
+def crumbs_ld(site, trail):
+    """BreadcrumbList for a page. `trail` is [(name, root-relative path), ...].
+
+    Google uses it to show the trail in place of the raw URL in results, and it
+    tells it how the listing sits under Properties / Rentals.
+    """
+    return jsonld({
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name,
+             "item": abs_url(site, path)}
+            for i, (name, path) in enumerate(trail, start=1)
+        ],
+    })
+
+
+def seo_text(source, fallback_title, fallback_desc):
+    """Search title + meta description for a page.
+
+    Both come from data/listings.json when present — the keyword-led copy from
+    the SEO sheet, written to earn the click in a results page. Anything
+    without an entry falls back to the descriptive site pattern.
+    """
+    return (source.get("seo_title") or fallback_title,
+            source.get("seo_description") or fallback_desc)
+
+
 def seo_tags(site, canonical_path, title, desc, image_abs, og_type="website"):
     """Canonical + Open Graph + Twitter card tags for a page."""
     canon = abs_url(site, canonical_path)
@@ -146,7 +173,7 @@ def jsonld(obj):
 
 # Bump ASSET_VER whenever site.css / site.js change, so browsers re-fetch
 # them instead of serving a stale cached copy.
-ASSET_VER = "9"
+ASSET_VER = "10"
 GA_ID = ""  # GA4 Measurement ID (G-XXXXXXXXXX); set from site["ga_id"] at build time
 GTM_ID = ""  # Google Tag Manager container ID (GTM-XXXXXXX); set from site["gtm_id"] at build time
 
@@ -843,6 +870,7 @@ def build_home(site, listings):
   <div class="hero-top"><div class="wrap"><div class="hero-inner">
     <span class="eyebrow reveal in">15.49°N · 73.83°E — Panjim, Goa</span>
     <h1 class="reveal in d1">Where luxury meets<br>the <em>Arabian Sea.</em></h1>
+    <p class="hero-kw reveal in d2">Luxury villas, pool homes and apartments for sale in North &amp; South Goa.</p>
     <p class="hero-sub reveal in d2">A boutique brokerage for Goa's finest homes — curated by licensed civil engineers who read a property in blueprints before they sell it in brochures.</p>
     <div class="hero-actions reveal in d3">
       <a href="{lk['properties']}" class="btn solid"><span>Explore Properties</span></a>
@@ -852,9 +880,11 @@ def build_home(site, listings):
   <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
 </section>"""
 
-    title = f"{site['name']} — {site['tagline']}"
-    desc = ("Mindscape Properties is a premium boutique real estate brokerage in Panjim, Goa. "
-            "Engineer-led, curated luxury villas. Where luxury meets the Arabian Sea.")
+    title, desc = seo_text(
+        site.get("seo", {}).get("home", {}),
+        f"{site['name']} — {site['tagline']}",
+        "Mindscape Properties is a premium boutique real estate brokerage in Panjim, Goa. "
+        "Engineer-led, curated luxury villas. Where luxury meets the Arabian Sea.")
     org_ld = jsonld({
         "@context": "https://schema.org", "@type": "RealEstateAgent",
         "name": site["name"], "url": abs_url(site),
@@ -911,10 +941,13 @@ def build_listings(site, listings):
   </div>
 </div></section>"""
 
-    title = f"Properties — {site['name']}"
-    desc = "Browse Mindscape Properties' curated collection of premium villas and homes across Goa. Filter by location and bedrooms; pricing shared on request."
+    title, desc = seo_text(
+        site.get("seo", {}).get("properties", {}),
+        f"Properties — {site['name']}",
+        "Browse Mindscape Properties' curated collection of premium villas and homes across Goa. Filter by location and bedrooms; pricing shared on request.")
     og_img = abs_url(site, img_path("", listings[0]["slug"], listings[0]["card_image"]))
-    seo = seo_tags(site, "properties/", title, desc, og_img)
+    seo = (seo_tags(site, "properties/", title, desc, og_img) + "\n"
+           + crumbs_ld(site, [("Home", ""), ("Properties", "properties/")]))
     return (head(title, desc, root, page_js="listings.js", extra_head=seo)
             + nav(site, lk, root, active="properties", solid=True)
             + header_block + listings_block + contact_section(site) + footer(site, lk, root)
@@ -974,13 +1007,16 @@ def build_rentals_index(site, rentals):
   </div>
 </div></section>"""
 
-    title = f"Rentals — Homes to Rent in Goa · {site['name']}"
-    desc = ("Rent a home in Goa with Mindscape Properties — long-term monthly rentals and "
-            "holiday villas, personally inspected. Filter by location, stay type and bedrooms.")
+    title, desc = seo_text(
+        site.get("seo", {}).get("rentals", {}),
+        f"Rentals — Homes to Rent in Goa · {site['name']}",
+        "Rent a home in Goa with Mindscape Properties — long-term monthly rentals and "
+        "holiday villas, personally inspected. Filter by location, stay type and bedrooms.")
     og_stub = rentals[0] if rentals else None
     og_img = (abs_url(site, img_path("", og_stub["slug"], og_stub["card_image"]))
               if og_stub else abs_url(site, "assets/mindscape-logo-dark-600x200.png"))
-    seo = seo_tags(site, "rentals/", title, desc, og_img)
+    seo = (seo_tags(site, "rentals/", title, desc, og_img) + "\n"
+           + crumbs_ld(site, [("Home", ""), ("Rentals", "rentals/")]))
     return (head(title, desc, root, page_js="listings.js", extra_head=seo)
             + nav(site, lk, root, active="rentals", solid=True)
             + header_block + body + contact_section(site, rental=True) + footer(site, lk, root)
@@ -1015,8 +1051,8 @@ def build_rental_detail(site, l):
   <div class="props-foot reveal"><a href="{lk['rentals']}" class="btn"><span>Back to All Rentals</span></a></div>
 </div></section>"""
 
-    title = f"{l['name']} for Rent — {l['location']}, Goa · {site['name']}"
-    desc = l["short"]
+    title, desc = seo_text(
+        l, f"{l['name']} for Rent — {l['location']}, Goa · {site['name']}", l["short"])
     wa_text = (f"Hi Mindscape, I'd like to enquire about renting {l['name']} "
                f"(Ref {l['ref']}), {l['location']}, {l['region']}. "
                f"Please share the rent and availability.")
@@ -1029,7 +1065,9 @@ def build_rental_detail(site, l):
         "address": {"@type": "PostalAddress", "addressLocality": l["location"],
                     "addressRegion": l["region"], "addressCountry": "IN"},
     })
-    seo = seo_tags(site, canon, title, desc, og_img, og_type="article") + "\n" + prod_ld
+    seo = (seo_tags(site, canon, title, desc, og_img, og_type="article") + "\n" + prod_ld
+           + "\n" + crumbs_ld(site, [("Home", ""), ("Rentals", "rentals/"),
+                                     (l["name"], canon)]))
     return (head(title, desc, root, extra_head=seo)
             + nav(site, lk, root, active="rentals", solid=True)
             + breadcrumb + body + LIGHTBOX
@@ -1065,8 +1103,8 @@ def build_detail(site, l, listings):
   <div class="props-foot reveal"><a href="{lk['properties']}" class="btn"><span>Back to All Properties</span></a></div>
 </div></section>"""
 
-    title = f"{l['name']} — {l['location']}, Goa · {site['name']}"
-    desc = l["short"]
+    title, desc = seo_text(
+        l, f"{l['name']} — {l['location']}, Goa · {site['name']}", l["short"])
     wa_text = (f"Hi Mindscape, I'm interested in {l['name']} (Ref {l['ref']}), "
                f"{l['location']}, {l['region']}. Please share more details.")
     canon = f"properties/{l['slug']}/"
@@ -1078,7 +1116,9 @@ def build_detail(site, l, listings):
         "address": {"@type": "PostalAddress", "addressLocality": l["location"],
                     "addressRegion": l["region"], "addressCountry": "IN"},
     })
-    seo = seo_tags(site, canon, title, desc, og_img, og_type="article") + "\n" + prod_ld
+    seo = (seo_tags(site, canon, title, desc, og_img, og_type="article") + "\n" + prod_ld
+           + "\n" + crumbs_ld(site, [("Home", ""), ("Properties", "properties/"),
+                                     (l["name"], canon)]))
     return (head(title, desc, root, extra_head=seo)
             + nav(site, lk, root, active="properties", solid=True)
             + breadcrumb + body + LIGHTBOX
@@ -1112,9 +1152,11 @@ def build_blog_index(site, posts):
   <div class="journal-grid">{cards}</div>
 </div></section>"""
 
-    title = f"Journal — Goa Property Guides & Insights · {site['name']}"
-    desc = ("Expert guides on buying property in Goa — NRI eligibility, RERA, title and "
-            "due diligence, North vs South Goa, and choosing villas, apartments or plots.")
+    title, desc = seo_text(
+        site.get("seo", {}).get("journal", {}),
+        f"Journal — Goa Property Guides & Insights · {site['name']}",
+        "Expert guides on buying property in Goa — NRI eligibility, RERA, title and "
+        "due diligence, North vs South Goa, and choosing villas, apartments or plots.")
     breadcrumbs = jsonld({
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [
@@ -1213,8 +1255,8 @@ def build_post(site, post, posts):
 </div></section>
 {related}"""
 
-    title = f"{post['title']} · {site['name']}"
-    desc = post["excerpt"]
+    title, desc = seo_text(
+        post, f"{post['title']} · {site['name']}", post["excerpt"])
     img_abs = abs_url(site, blog_img("", post["hero_image"]))
     posting = {
         "@context": "https://schema.org", "@type": "BlogPosting",
@@ -1255,7 +1297,9 @@ def build_post(site, post, posts):
 
 
 def build_sitemap(site, listings, posts, rentals):
-    urls = ["", "properties/", "rentals/", "journal/"]
+    # "services/" is hand-maintained rather than generated, but it still has to
+    # be discoverable — it targets the Fire NOC and liaisoning searches.
+    urls = ["", "properties/", "rentals/", "journal/", "services/"]
     urls += [f"properties/{l['slug']}/" for l in listings]
     urls += [f"rentals/{r['slug']}/" for r in rentals]
     urls += [f"journal/{p['slug']}/" for p in posts]

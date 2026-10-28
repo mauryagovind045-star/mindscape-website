@@ -13,7 +13,25 @@
     "ga_id": "",
     "instagram": "#",
     "linkedin": "#",
-    "gtm_id": "GTM-M8RT9NFK"
+    "gtm_id": "GTM-M8RT9NFK",
+    "seo": {
+      "home": {
+        "seo_title": "Luxury Villas for Sale in Goa | Mindscape Properties",
+        "seo_description": "Engineer-led real estate brokerage in Panjim, Goa. Buy verified luxury villas, pool homes and apartments in Siolim, Assagao, Porvorim and across North Goa."
+      },
+      "properties": {
+        "seo_title": "Villas & Apartments for Sale in Goa | Mindscape Properties",
+        "seo_description": "Browse engineer-verified villas, apartments and plots for sale in North and South Goa: Siolim, Anjuna, Porvorim, Varca and more. Price on request."
+      },
+      "rentals": {
+        "seo_title": "Villas for Rent in Goa, Monthly & Holiday | Mindscape",
+        "seo_description": "Furnished villas for rent in Assagao and Porvorim, Goa. Long-term monthly rentals and holiday stays, personally inspected. Check availability on WhatsApp."
+      },
+      "journal": {
+        "seo_title": "Goa Property Guides & Buying Advice | Mindscape",
+        "seo_description": "Expert guides to buying property in Goa — NRI rules, RERA, title checks, Sanad conversion and where to buy. From an engineer-led Goa brokerage."
+      }
+    }
   },
   "rentals": [
     {
@@ -38,6 +56,8 @@
         "Gated Community"
       ],
       "short": "A fully furnished three-bedroom pool villa with a private garden and staff quarters, inside a gated community in Assagao — North Goa's most sought-after village address.",
+      "seo_title": "3 BHK Pool Villa for Rent in Assagao, Goa | ₹2.5L/month",
+      "seo_description": "Fully furnished 3 BHK villa for rent in a gated Assagao community, North Goa, with private pool, garden and staff quarters. ₹2.5 L/month. Check availability.",
       "description": [
         "A two-storey villa in a secure gated community in the heart of Assagao, wrapped around its own swimming pool, timber deck and landscaped lawn. Spacious halls on both the ground and first floor — the upper one opening to a balcony — give the home rare breathing room, with a separate dining area and kitchen.",
         "Three furnished bedrooms, a dedicated servant's quarter, and interiors that are genuinely move-in ready: walk in with your suitcases, and the house does the rest. Minutes from Assagao's cafés and restaurants, and a short drive to Anjuna and Vagator."
@@ -162,6 +182,8 @@
         "900 sq ft Lawn"
       ],
       "short": "A fully furnished four-bedroom villa across three floors in a gated Porvorim community — glass-facade living room, a 900 sq ft rear lawn, society pool and daily housekeeping, with green views from every room.",
+      "seo_title": "4 BHK Furnished Villa for Rent in Porvorim | ₹1.5L/month",
+      "seo_description": "Furnished 4 BHK villa for rent in gated Porvorim, Goa: 2,379 sq ft, 900 sq ft lawn, society pool and daily housekeeping. ₹1.5 L/month. Check availability.",
       "description": [
         "Spread over three floors on a 221 sq m plot, the villa opens with a glass-facade living and dining room that looks straight onto its 900 sq ft rear lawn and paved patio with outdoor furniture. The open kitchen — complete with a wine rack — a guest restroom and dedicated parking round out the ground floor.",
         "Three bedrooms sit on the first floor (one ensuite, two sharing a common bath), while the entire second floor belongs to the master suite with its oversized bathroom and a private terrace made for parties and barbecues. Tasteful woodwork throughout, six air-conditioned rooms, blackout curtains and a full set of appliances make it genuinely move-in ready — with daily housekeeping and access to the society swimming pool. The scenic Torda creek route keeps the drive home green, yet Mall De Goa and the highway are just 3 km away."
@@ -279,6 +301,8 @@
         "Gated Community"
       ],
       "short": "A premium independent 4-bedroom villa in a gated Porvorim community — fully furnished European-style interiors, a private compound wall with landscaped garden, and clubhouse, pool, tennis and mini-golf amenities at your doorstep.",
+      "seo_title": "4 BHK Independent Villa for Rent in Porvorim | Highland",
+      "seo_description": "Furnished 4 BHK independent villa for rent in gated Porvorim, Goa: European interiors, private garden, clubhouse, pool and tennis. ₹2.3 L/month. Enquire.",
       "description": [
         "Set on a 328 sq m plot behind its own compound wall and landscaped garden, this independent villa offers 2,753 sq ft of fully furnished, European-styled living — coffered ceilings, chandeliers, a fireplace lounge, and a formal dining room flowing into a breakfast-bar kitchen. Four bedrooms include a generous master suite and a delightful children's room with a hand-painted world-map mural and window-seat bay.",
         "The gated community reads like a resort: clubhouse and gym, swimming pool, tennis and basketball courts, a mini golf course, children's play area, a two-mile walkway and 24x7 CCTV security — with parking for three cars, backup services, and a pickleball court on the way. Panaji is 6 km away, Mall De Goa six minutes, and the GCA Stadium three."
@@ -415,6 +439,8 @@
         "Gated · 14 Villas"
       ],
       "short": "A private-pool villa in a gated society of just fourteen — resort living at North Goa's most desirable address.",
+      "seo_title": "4 BHK Pool Villa for Sale in Siolim, Goa | Casa Solis",
+      "seo_description": "Casa Solis: 3–4 BHK private-pool villa in a gated society of just 14 villas in Siolim, North Goa. 2,611 sq ft, engineer-verified. Enquire for price.",
       "description": [
         "A luxury three-to-four bedroom villa in prime Siolim, wrapped around its own private swimming pool. Portuguese-arched windows, terrazzo floors and hand-laid patterned tile give every room genuine Goan character.",
         "Set within an exclusive gated community of only fourteen villas — secure, serene, and minutes from the best beaches and tables in North Goa."
@@ -537,6 +563,8 @@
         "Rooftop Terrace"
       ],
       "short": "A fully-furnished 3-bedroom villa with a private pool and rooftop terrace, moments from Anjuna — ready to move in.",
+      "seo_title": "3 BHK Furnished Pool Villa for Sale in Anjuna | Casa Mahua",
+      "seo_description": "Casa Mahua: ready-to-move, fully furnished 3 BHK villa near Anjuna, North Goa, with private pool and rooftop terrace. 3,013 sq ft carpet. Enquire for price.",
       "description": [
         "An independent three-bedroom villa in the heart of Anjuna, North Goa's most sought-after coast. Full-height glazing folds the tropical garden and private pool into every living space, while signature black-and-white patterned floors and a sculpted geometric ceiling give the home its distinct Goan-modern character.",
         "Offered fully furnished and ready to move in. Freehold title, private parking, and a rooftop terrace for sundowners complete the package."
@@ -671,6 +699,8 @@
         "Fully Furnished"
       ],
       "short": "A four-bedroom villa in leafy Aldona — twin master suites with skylight baths, a private plunge pool, and a rooftop terrace over the river-green valley.",
+      "seo_title": "4 BHK Villa with Plunge Pool for Sale in Aldona, Goa",
+      "seo_description": "4 BHK independent villa for sale in Aldona, North Goa: twin master suites, private plunge pool and rooftop terrace with valley views. 3,229 sq ft. Enquire now.",
       "description": [
         "An independent four-bedroom villa in Aldona, one of North Goa's greenest and most storied villages, where the Mapusa river and Portuguese-era lanes set an unhurried pace. Laid out over three levels (G+2), the home opens onto a private landscaped garden, a plunge pool, and wide balconies that frame the valley.",
         "The ground floor holds an open living and dining space, a modern kitchen, a guest bedroom and a powder room. Above sit two master suites — each with its own skylit bathroom — a family lounge, and a rooftop terrace made for sundowners. A servant room and covered parking complete the home, which is offered fully furnished on completion."
@@ -797,6 +827,8 @@
         "Fully Furnished"
       ],
       "short": "A ready-to-move 3-bedroom villa in Morjim — Portuguese arches, wooden-rafter ceilings, zellige bathrooms and a private courtyard pool, fully furnished.",
+      "seo_title": "3 BHK Pool Villa in Morjim, Goa (Sold) | Villa Quagga",
+      "seo_description": "Villa Quagga, a furnished 3 BHK Portuguese-style villa with courtyard pool in Morjim, is sold. Looking for something similar in North Goa? See current villas.",
       "description": [
         "A characterful three-bedroom villa in the quiet townlet of Morjim, North Goa, where Portuguese whimsy meets tropical minimalism. Arched windows, wooden-rafter ceilings and hand-glazed zellige bathrooms give every room genuine Goan-Mediterranean character, while a double-height living room opens to field and garden views.",
         "Offered fully furnished and ready to move in. A private courtyard pool, subtropical garden and large terrace complete the home — with round-the-clock concierge, property management and security on hand. Morjim beach is minutes away."
@@ -927,6 +959,8 @@
         "Under Construction"
       ],
       "short": "Our most substantial residence — a Portuguese-Mediterranean villa in Siolim across four levels, with five suites, a home theatre, spa, lift and private pool.",
+      "seo_title": "5 BHK Luxury Villa for Sale in Siolim with Pool & Lift",
+      "seo_description": "5 BHK Portuguese-Mediterranean villa for sale in Siolim, North Goa: 9,148 sq ft over four levels with private pool, home theatre, spa and lift. Enquire.",
       "description": [
         "A landmark residence under construction in Siolim, North Goa — a Portuguese-Mediterranean villa arranged over four levels, from a lower-ground garden suite to a rooftop terrace bar. Arched colonnades, terracotta-tiled roofs and full-height windows frame a private pool and sun deck at its heart.",
         "Five bedroom suites, a home theatre, a spa with steam room, and a passenger lift serving every floor make this the most substantial home in our collection. Set on an 800 sq.m plot with sub-tropical gardens, staff quarters and covered parking.",
@@ -1082,6 +1116,8 @@
         "Managed Rentals"
       ],
       "short": "A boutique gated collection of wellness studio residences in Orlim, South Goa — conceived as turnkey retreats with certified air, acoustic and thermal comfort, and a managed short-stay rental programme.",
+      "seo_title": "Studio Apartments for Sale in Orlim, South Goa | D7 Oceans",
+      "seo_description": "D7 Oceans: new-launch wellness studio residences in Orlim, South Goa. Gated, turnkey, with a managed short-stay rental programme. Enquire for price.",
       "description": [
         "D7 Oceans is a boutique, gated low-rise in Orlim — a quiet riverside pocket of South Goa's Salcete belt. Its studio residences are conceived not as ordinary units but as turnkey wellness retreats: calm, self-contained spaces designed to host, heal and rest, wrapped in a warm Indo-Portuguese architecture of pitched terracotta roofs, arched detailing and rattan interiors.",
         "What sets the project apart is how it is built and tested. Each home is delivered to a measured standard of comfort — certified indoor air quality, acoustic insulation for genuinely quiet stays, thermal-insulated green-building construction that keeps interiors cool through the Goan summer, and Vaastu-aligned layouts intended to support clarity and better sleep.",
@@ -1201,6 +1237,8 @@
         "Possession 2028"
       ],
       "short": "Contemporary 2 BHK holiday homes in upmarket Bambolim — a boutique gated low-rise with a resort-style pool, minutes from Panjim and the Atal Setu bridge.",
+      "seo_title": "2 BHK Apartments for Sale in Bambolim, Goa | Horizon 14",
+      "seo_description": "Horizon 14: 2 BHK holiday homes in Bambolim near Panjim, 1,137–1,262 sq ft, in a gated low-rise with pool. Possession May 2028. Enquire for price.",
       "description": [
         "Horizon 14 is a boutique collection of contemporary 2 BHK holiday homes in Bambolim — one of North Goa's best-connected addresses, moments from Panjim, the NH-66 and the landmark Atal Setu bridge. Its sculpted, organic architecture, with curved balconies and warm laterite-stone accents, gives the building a character all its own amid the tropical greenery.",
         "Inside, light-filled living spaces open through wide sliding glass to private balconies, framed by wood-slat feature walls, gold accent lighting and modular kitchens. Well-proportioned bedrooms, vitrified flooring, teak main doors and a warm contemporary palette carry the same considered detailing through every home.",
@@ -1330,6 +1368,8 @@
         "Paddy-Field Facing"
       ],
       "short": "A gated enclave of seven paddy-field-facing villas in Marna, Siolim — 3-bedroom homes with double-height living, private infinity pools and Portuguese-inspired architecture.",
+      "seo_title": "3 BHK Villas with Infinity Pool in Siolim, Goa | Tamega",
+      "seo_description": "Tamega: gated enclave of 7 paddy-facing 3 BHK villas in Marna, Siolim. About 3,580 sq ft, private infinity pools, double-height living. New launch. Enquire.",
       "description": [
         "Tamega is a serene residential enclave of just seven homes, set across 2,475 square metres in the coveted village of Marna, Siolim. Each villa is thoughtfully composed to exude quiet luxury and a deep connection to Goa's landscape — framed by open paddy fields and lush countryside, yet minutes from the beaches and bars of the north.",
         "The architecture draws on Goa's Portuguese heritage — earthy tones, timeless proportions and modern comfort in equal measure. Inside, a double-height living area is bathed in natural light and opens through an open-plan layout to a contemporary kitchen and dining space. Three inviting bedrooms, including a master suite, are finished with soft hues and modern en-suite bathrooms with upscale fittings.",
@@ -1460,6 +1500,8 @@
         "Gated Enclave"
       ],
       "short": "An intimate enclave of nine Portuguese-inspired villas in Vaddo, Siolim — 4-bedroom homes across three levels, each with a private pool, double-height living and hand-finished heritage detailing.",
+      "seo_title": "4 BHK Pool Villas for Sale in Siolim, Goa | Caladium",
+      "seo_description": "Caladium: 9 Portuguese-inspired 4 BHK villas in Vaddo, Siolim, North Goa. Three levels, private pool, double-height living. New launch. Enquire for price.",
       "description": [
         "Caladium is an intimate gated enclave of just nine Portuguese-inspired villas, tucked into the palm-shaded countryside of Vaddo, Siolim. Arched façades, terracotta Mangalore-tiled roofs and hand-finished details blend effortlessly into Goa's landscape, while each home stands on its own generous plot for genuine privacy and space.",
         "Every villa unfolds across three levels around soaring double-height living areas, tall French doors and graceful arched openings that pull in natural light. A rich material palette — lime-finished walls, cement-tile and natural-stone floors, exposed timber beams and imported marble — carries through four en-suite bedrooms, a spa-inspired master and a modular kitchen with premium appliances. Integrated smart-home automation and split air-conditioning are built in throughout.",
@@ -1586,6 +1628,8 @@
         "650 m to the Beach"
       ],
       "short": "A 3-bedroom Balinese-inspired villa just 650 m from Fatrade Beach in South Goa — soft arches, open courtyards and a 9 × 14 metre private pool on a 750 sqm freehold plot.",
+      "seo_title": "3 BHK Villa near Fatrade Beach, South Goa | Sanctuary 108",
+      "seo_description": "Sanctuary at 108: Balinese-style 3 BHK villa for sale 650 m from Fatrade Beach, South Goa. 750 sq m freehold plot, 9x14 m private pool. Enquire for price.",
       "description": [
         "Sanctuary at 108 is a private Balinese-inspired villa set just 650 metres from Fatrade Beach, in one of South Goa's most pristine and quietly tucked-away coastal settings. Inspired by the tranquil elegance of Balinese design, the home embraces open spaces, natural light and a seamless connection to the tropical landscape — a rhythm of calm and simplicity, a sanctuary by the sea.",
         "Soft arches and open volumes give way to seamless indoor–outdoor living, finished in natural materials and a warm tropical palette. Full-height windows and skylights flood every room with daylight, framing views of greenery and sky, while landscaped gardens, quiet sit-outs and open courtyards create intimate spaces to relax and entertain amid lush greenery.",
@@ -1711,6 +1755,8 @@
         "Swimming Pool"
       ],
       "short": "Contemporary 2 & 3 BHK apartments in a gated, amenity-rich enclave on the fringes of upmarket Porvorim — resort-style pool, landscaped gardens and clubhouse, minutes from Panjim and Mall de Goa.",
+      "seo_title": "2 & 3 BHK Flats for Sale in Alto Porvorim | Elite Square",
+      "seo_description": "Elite Square: ready-to-move 2 & 3 BHK apartments in Alto Porvorim, Goa, 1,265–1,518 sq ft, with pool, clubhouse and gardens near Panjim and Mall de Goa.",
       "description": [
         "Elite Square is a gated, ready-to-move-in residential enclave of contemporary 2 and 3 BHK apartments set on the fringes of Porvorim, one of North Goa's most upmarket and best-connected addresses. Laid out across four low-rise blocks around landscaped gardens, a fountain plaza and a resort-style swimming pool, it commands open views of gorgeous natural greenery while keeping the city moments away.",
         "The homes are designed around light and space — a spacious living room set apart from the dining area, well-proportioned bedrooms with ample natural light, and private covered terraces that open to the serenity of nature. Apartments come fitted with a modular kitchen, air-conditioning and fans, with 2 BHK homes from ~117 sq m and 3 BHK homes at ~141 sq m of built-up area.",
@@ -1835,6 +1881,8 @@
         "Gated Community"
       ],
       "short": "A gated Mediterranean-style community in Pilerne — 3, 4 & 5 bedroom independent villas each with a private pool, wrap-around penthouses and a branded retail high street, ideally placed between Panjim, Mapusa and both airports.",
+      "seo_title": "Pool Villas & Penthouses in Pilerne, Goa | City of Joy",
+      "seo_description": "City of Joy: gated community in Pilerne, North Goa with 3, 4 & 5 BHK private-pool villas (2,664–4,771 sq ft) and 3 BHK penthouses. New launch. Enquire.",
       "description": [
         "City of Joy is a complete gated development of luxurious villas, penthouses and branded retail outlets set in the picturesque village of Pilerne — a few minutes from the ever-popular beaches of Calangute and Candolim, yet close to the fast-developing commercial hub of Porvorim. Wrapped in green paddy fields and hillocks and beside the Pilerne lake, it enjoys excellent highway connectivity to Panjim on the Mandovi, the market town of Mapusa, and both the Dabolim and Mopa airports.",
         "With modern architecture reminiscent of the Mediterranean, the community offers 3, 4 and 5 bedroom independent villas within the safety of a gated enclave — each with its own private swimming pool, ample parking and verandah sit-outs framing landscaped gardens. Arched windows, tiled roofs and double-height living rooms give every home genuine character, while the larger five-bedroom villas add a private lift and staff quarters for families with help. Villa built-up sizes range from roughly 2,664 sq ft for a three-bedroom home to 4,771 sq ft for a five-bedroom.",
@@ -1963,6 +2011,8 @@
         "Just 36 Homes"
       ],
       "short": "An exclusive eight-storey residential tower of just thirty-six three-bedroom apartments near Muth in Gogol, Margao — purely residential, with a clubhouse, rooftop sky walking track and terrace garden promenade, moments from Margao town.",
+      "seo_title": "3 BHK Flats for Sale in Gogol, Margao | Upper Crest",
+      "seo_description": "Upper Crest: 36 exclusive 3 BHK apartments in an eight-storey tower in Gogol, Margao, with clubhouse and rooftop walking track. New launch. Enquire.",
       "description": [
         "Upper Crest is a thoughtfully designed residential tower rising near Muth in Gogol, just off the Margao–Curtorim road — a quiet, well-connected pocket of South Goa moments from Margao town, the Eastern Bypass and Big Foot Circle. Conceived as an exclusive address of only thirty-six three-bedroom homes, it is a fully residential building with no commercial activity, so the privacy and calm of home is never infringed upon.",
         "Every apartment is planned around light and air — windows oriented for maximum sunlight with generous wind channelling, wide balconies, French doors and enclosed utility balconies framing open views. The tower stands over two levels of stilt car parking (P1 + P2) beneath eight residential floors, served by two automatic elevators — one passenger and one service — with power back-up for lifts and common areas, 24-hour CCTV monitoring of key areas and a fire-fighting system throughout.",
@@ -2073,6 +2123,8 @@
         "Only 8 Sanctuaries"
       ],
       "short": "A rare collection of just eight grand three-bedroom spa villas in Socorro, North Goa — each a four-level sanctuary with its own walk-in plunge pool, private lift, steam room and rooftop jacuzzi, minutes from Porvorim and the beaches beyond.",
+      "seo_title": "3 BHK Spa Villas with Lift in Socorro, Porvorim | Amara",
+      "seo_description": "Amara: just 8 four-level 3 BHK spa villas in Socorro near Porvorim, each with private lift, plunge pool, steam room and rooftop jacuzzi. New launch. Enquire.",
       "description": [
         "Amara is a limited collection of only eight spa villas set among the paddy fields and heritage homes of Socorro — a serene village in North Goa where rolling green fields meet the buzz of Porvorim, just five minutes away. Conceived as soulful sanctuaries rather than mere homes, each residence is a study in biophilic, GRIHA-certified design that reconnects you with nature without asking you to compromise on comfort. Only eight will ever exist.",
         "Every villa is a grand three-bedroom residence rising over four levels, wrapped around a walk-in plunge pool you step into straight from the living room — no barriers, just liquid luxury. Vaulted, dome-topped architecture frames arched windows and wide balconies, while a private lift connects the ground-floor living, dining and kitchen up through en-suite bedrooms to a top-floor skylight lounge, steam room and rooftop jacuzzi open to the stars. A water feature greets you at the entrance, and spa-like bathrooms, a lavish master bath, walk-in wardrobes and a hardwood staircase complete the sense of a private resort.",
@@ -2264,6 +2316,8 @@
         "Betalbatim — near Colva"
       ],
       "short": "A boutique cluster of Indo-Portuguese-style 3 BHK pool villas in Betalbatim, South Goa — each with its own plunge pool and a rooftop pergola lounge in the palms, minutes from Colva Beach and an easy drive to Margao.",
+      "seo_title": "3 BHK Pool Villas for Sale in Betalbatim, Goa | Namasyaa",
+      "seo_description": "Namasyaa: Indo-Portuguese 3 BHK villas in Betalbatim, South Goa, each with plunge pool and rooftop pergola, minutes from Colva Beach. Under construction.",
       "description": [
         "Namasyaa sits in Betalbatim, one of South Goa's most quietly coveted coastal villages — a green, unhurried enclave off Colva Road where coconut groves still outnumber compound walls. Colva Beach and Betalbatim's famous sunset sands are both minutes away, and Margao's markets, schools and railway station are an easy drive inland.",
         "The villas themselves are a study in the Indo-Portuguese vernacular done properly: terracotta-tiled roofs, arched balconies, bay windows and deep awnings over walled garden courts. Each residence is a three-bedroom home rising over three levels — living, dining and kitchen opening to a private plunge pool at the entrance court, bedrooms above, and the whole home crowned by a rooftop lounge under a vine-laced pergola, open to the palm canopy.",
@@ -2403,6 +2457,8 @@
         "Only 8 Villas"
       ],
       "short": "A limited collection of just eight neoclassical 4 BHK pool villas on ~1.3 acres in Varca, South Goa — grand arched facades, private pools and jacuzzi master baths, with a residents' clubhouse, gym and gazebo gardens minutes from Varca Beach.",
+      "seo_title": "4 BHK Pool Villas for Sale in Varca, Goa | Royal Oceanic",
+      "seo_description": "Royal Oceanic Bliss: 8 neoclassical 4 BHK villas (about 4,896 sq ft) in Varca, South Goa, with private pools, clubhouse and gym near Varca Beach. Enquire.",
       "description": [
         "Royal Oceanic Bliss sits in Varca, on the quietest stretch of South Goa's Salcete coast — a village of white-sand beaches, seaside chapels and the luxury-resort belt that runs south towards Cavelossim, with Margao's markets and railway station an easy drive inland. This is the Goa of unhurried mornings and empty beaches, fifteen minutes from everything you need.",
         "The collection is deliberately small: eight independent villas across roughly 1.3 acres, each a grand four-bedroom residence of about 4,896 sq ft in a neoclassical idiom — double-height arched windows, columned porte-cochère, terracotta roofs and walled garden courts. Inside, arched living rooms rise two storeys, the master bath is crowned by its own jacuzzi, and every villa keeps its own private pool and covered parking within its walls.",
@@ -2588,6 +2644,8 @@
         "Only 7 Villas"
       ],
       "short": "A gated lane of just seven Bali-style 3 BHK pool villas at Penha de França, on Porvorim's forested Panjim edge — tropical architecture, private pools and decks, with all of North Goa's beaches, dining and casinos within an easy half hour.",
+      "seo_title": "3 BHK Bali-Style Pool Villas in Porvorim | Kai Villas",
+      "seo_description": "Kai Villas: 7 Bali-style 3 BHK private-pool villas at Penha de Franca, Porvorim, on Panjim's edge. North Goa beaches within 30 min. New launch. Enquire.",
       "description": [
         "Kai Villas sits at Penha de França — the leafy, forested pocket where Porvorim slopes down to the Mandovi, minutes from Mall de Goa and the bridges into Panjim. It is the rare North Goa address that puts the whole map within reach: Miramar and the Candolim–Calangute–Baga beach run, the river casinos, Reis Magos fort and the capital's dining are all an easy drive, while home stays wrapped in green.",
         "The collection is a single gated lane of seven villas (with future phases to follow) — each a three-bedroom, Bali-style home with its own swimming pool and deck, landscaped garden and paved driveway. Interiors keep the tropical language honest: terrazzo and wooden floors, exposed-brick accents, gypsum-smooth walls, a modular kitchen with hob and chimney, and bathrooms with glass-partitioned wet and dry zones. Construction is quake-resistant RCC with heat-insulated external blocks and full damp-proofing.",
@@ -2759,6 +2817,8 @@
         "Only 10 Villas"
       ],
       "short": "A ready-to-move gated community of just ten sunlit pool villas at Maina–Sodiem, Siolim — 4 and 5 bedroom homes of 3,494–4,077 sq ft with a lift in every villa, skylit living spaces and private pools, minutes from Assagao's dining and Morjim's sands. RERA PRGO05242225.",
+      "seo_title": "4 & 5 BHK Villas with Lift for Sale in Siolim | Casa Solaris",
+      "seo_description": "Casa Solaris: ready-to-move gated community of 10 pool villas in Siolim. 4–5 BHK, 3,494–4,077 sq ft, lift in every villa. RERA PRGO05242225. Enquire.",
       "description": [
         "Casa Solaris takes its name from the sun — and builds the whole home around it. Skylights and expansive glazing pour daylight into the ground-floor living and dining spaces, which open through a veranda to your own pool and garden. Around you: the paddy fields and low hills of Siolim, with Assagao's restaurant belt and the sands of Morjim and Vagator a short drive away.",
         "Only ten villas make up the community, each rising three levels with a private lift — four or five bedrooms depending on the plan, with balconies and terraces at every turn. RERA carpet areas run from 2,238 to 2,963 sq ft (built-up 3,494 to 4,076.5 sq ft) across seven distinct layouts, so there is a plan to fit how you actually live. Every villa carries its own pool filtration, water tanks and STP, three-phase electricals and anti-skid flooring on a quake-resistant RCC frame.",
@@ -2957,6 +3017,8 @@
         "Pool, Gym & Clubhouse"
       ],
       "short": "A serene gated community of spacious 2 BHK apartments in the green village of Tivim, North Goa — open living-dining layouts flowing to planted balconies, with a swimming pool, gym, clubhouse and pickleball court, 5 minutes from Tivim railway station and ~30 minutes from Mopa airport. RERA PRGO04262700.",
+      "seo_title": "2 BHK Flats in Tivim, Goa from ₹75 Lakh | Palmeira Grove",
+      "seo_description": "Palmeira Grove: 2 BHK apartments in Tivim, North Goa from ₹75 L to 1.05 Cr, with pool, gym and clubhouse, near Tivim station and Mopa. RERA PRGO04262700.",
       "description": [
         "Palmeira Grove sits in Tivim, one of North Goa's last genuinely village-paced pockets — paddy greens, coconut groves and old Goan houses — yet two kilometres from Tivim railway station and about half an hour from Mopa International Airport. Mapusa's markets are fifteen minutes away, and the Assagao–Vagator–Morjim belt is within an easy twenty-to-twenty-five-minute drive.",
         "The apartments are thoughtfully planned 2 BHKs in two sizes — RERA carpet areas of 68 and 89 sq mt (roughly 732 and 958 sq ft), with built-up areas of 1,033 to 1,281 sq ft — arranged across Blocks A and B with four homes per floor. Open living and dining spaces connect through large glass doors to planted balconies, pulling in daylight, cross-ventilation and views of the surrounding greenery.",
@@ -3142,6 +3204,8 @@
         "Gated Community"
       ],
       "short": "3 & 4 BHK row villas and independent villas with private lifts and rooftop terraces, in an established gated community in Socorro (Porvorim) overlooking untouched paddy fields.",
+      "seo_title": "3 & 4 BHK Villas in Socorro, Goa | Raghavan Green Valley",
+      "seo_description": "3 & 4 BHK row and independent villas (3,108+ sq ft) with private lifts and rooftop terraces in a gated Socorro community overlooking paddy fields. Enquire.",
       "description": [
         "Raghavan Green Valley is the newest phase of an established gated community in Socorro — the green edge of Porvorim where paddy fields, mesmeric sunsets and birdsong at dawn are part of the address. The site sits just off Guirim junction, minutes between Mapusa and Panaji, with everyday conveniences a short drive away.",
         "The homes are three-and-four-bedroom row villas and independent villas, each rising from stilt-level covered parking through two living floors to a private rooftop terrace — with a lift inside every villa serving all levels. Wide balconies with flower boxes, arched Goan facades and laterite-stone bases give the homes their character; the independent villas add a private garden and plunge pool.",
@@ -3353,6 +3417,8 @@
         "Olaulim — on the Mandovi belt"
       ],
       "short": "Terracotta-hued 3 & 4 BHK pool villas in the riverside village of Olaulim — arched glass facades, private pools fed by sculptural stone waterfalls, and tropical backyards overlooking a natural stream, ten minutes from Moira.",
+      "seo_title": "3 & 4 BHK Pool Villas for Sale in Olaulim, Goa | Kama",
+      "seo_description": "Kama: 3 & 4 BHK pool villas (2,779+ sq ft) in riverside Olaulim, North Goa. Arched glass facades, private pools with stone waterfalls, near Moira. Enquire.",
       "description": [
         "Olaulim is one of North Goa's last genuinely quiet addresses — a village of paddy fields and coconut groves on the banks of the Mandovi, minutes from Moira and Mapusa yet a world away from the tourist belt. Architecture that's inspired by the peaceful beauty of dawn, these residences seek to capture the essence of Goan living and provide a peaceful escape where luxury and sustainability coexist, offering a lifestyle that nurtures the body, mind, and soul.",
         "Each villa opens through double-height arched glass onto its own pool and a landscaped tropical backyard that runs down to a natural stream. Interiors are semi-furnished with the option to fully furnish — Kota and lime-washed finishes, natural stone flooring, modular kitchens, home automation and air-conditioning, with staff quarters in every villa. The gated community adds a security cabin, CCTV, power backup, WiFi and private parking with EV-charging provision.",
@@ -3497,6 +3563,8 @@
         "39 m Road Frontage"
       ],
       "short": "A 5,000 sq m Sanad-converted, commercial-zoned land parcel on Margao's doorstep — 39 metres of continuous frontage on a major arterial road, 100% FAR, and the depth to pair a showroom or retail block with a rear residential or mixed-use component. Offered for outright acquisition.",
+      "seo_title": "5,000 sq m Commercial Plot for Sale in Margao, Goa",
+      "seo_description": "Sanad-converted, commercial-zoned 5,000 sq m plot in Davorlim, Margao, with 39 m main-road frontage and 100% FAR. Suits retail or mixed use. Enquire.",
       "description": [
         "Set in Davorlim, directly within Margao city's commercial catchment, this is a rare, ready-to-develop land holding in South Goa's primary commercial hub. The plot measures roughly 39 × 129 metres — a clean 5,000 sq m rectangle — with its full 39-metre width fronting a major route, giving showroom-grade visibility rather than a side-street address, and city-adjacent demand from retail chains, showroom brands and mixed-use developers without the acquisition premium of the beach belt.",
         "The land is Sanad-converted and commercially zoned, with 100% permissible FAR — approximately 5,000 sq m of total built-up area across all floors. The 129-metre depth is the real opportunity: enough to split the parcel into a front commercial block and a rear residential, hospitality or mixed component, subject to TCP confirmation. Formats that fit include an auto, furniture or appliance showroom; standalone or multi-brand retail anchored to the Margao catchment; a luxury villa project on the rear plot; or a mixed-use development combining commercial frontage with homes or hospitality behind.",
