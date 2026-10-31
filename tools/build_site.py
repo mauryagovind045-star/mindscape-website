@@ -173,7 +173,7 @@ def jsonld(obj):
 
 # Bump ASSET_VER whenever site.css / site.js change, so browsers re-fetch
 # them instead of serving a stale cached copy.
-ASSET_VER = "10"
+ASSET_VER = "11"
 GA_ID = ""  # GA4 Measurement ID (G-XXXXXXXXXX); set from site["ga_id"] at build time
 GTM_ID = ""  # Google Tag Manager container ID (GTM-XXXXXXX); set from site["gtm_id"] at build time
 
@@ -366,6 +366,7 @@ def footer(site, lk, root):
       </div>
       <div class="foot-col"><h4>Explore</h4>
         <a href="{lk['properties']}">Properties</a>
+        <a href="{root}properties/commercial-plots-in-goa/">Commercial Plots</a>
         <a href="{lk['rentals']}">Rentals</a>
         <a href="{lk['journal']}">Journal</a>
         <a href="{lk['services']}">Services</a>
@@ -904,6 +905,79 @@ def build_home(site, listings):
             + "\n</body>\n</html>\n")
 
 
+def build_collection(site, coll, listings):
+    """A browse page for one category of property, e.g. commercial land.
+
+    Search intent for "commercial plot for sale in Goa" is plural — people want
+    to see options and understand the ground rules, and Google ranks category
+    pages for it, not single listings. This page is that category page: the
+    matching listings, then the zoning / Sanad / FAR guidance a buyer needs,
+    with the detail pages linked from the cards.
+    """
+    root = "../../"
+    lk = links(root, on_home=False)
+    slug = coll["slug"]
+    canon = f"properties/{slug}/"
+
+    picked = [l for l in listings if l["slug"] in coll["include_slugs"]]
+    cards = "".join(property_card(l, root, site) for l in picked)
+    body = "".join(render_block(b, root) for b in coll.get("body", []))
+
+    faqs_html = ""
+    if coll.get("faqs"):
+        rows = "".join(
+            f'<div class="faq"><h3>{inline(f["q"], root)}</h3><p>{inline(f["a"], root)}</p></div>'
+            for f in coll["faqs"])
+        faqs_html = ('<div class="post-faqs">'
+                     '<div class="kf-title"><span class="diamond"></span>Frequently Asked</div>'
+                     f'{rows}</div>')
+
+    header_block = f"""
+<section class="page-header"><div class="glow"></div><div class="wrap">
+  <div class="breadcrumb reveal in"><a href="{lk['home']}">Home</a><span class="sep">/</span><a href="{lk['properties']}">Properties</a><span class="sep">/</span><span>{e(coll['nav_label'])}</span></div>
+  <span class="eyebrow reveal in">{e(coll['eyebrow'])}</span>
+  <h1 class="reveal in d1">{e(coll['h1'])}</h1>
+  <p class="reveal in d2">{e(coll['lede'])}</p>
+</div></section>"""
+
+    # One or two cards in a 3-up grid leaves dead columns; narrow and centre it.
+    grid_cls = "listings-grid" + (" few" if len(picked) < 3 else "")
+    listings_block = f"""
+<section class="listings"><div class="wrap">
+  <div class="{grid_cls}">{cards}</div>
+</div></section>"""
+
+    guide_block = f"""
+<section class="props" style="padding:0 0 90px;border-top:0"><div class="wrap">
+  <div class="post-shell" style="padding-top:0">
+    <article class="post-body reveal">
+      {body}
+      {faqs_html}
+    </article>
+  </div>
+</div></section>"""
+
+    title, desc = seo_text(coll, coll["h1"], coll["lede"])
+    og_img = abs_url(site, img_path("", picked[0]["slug"], picked[0]["card_image"])) if picked \
+        else abs_url(site, "assets/mindscape-logo-dark-600x200.png")
+    ld = [seo_tags(site, canon, title, desc, og_img),
+          crumbs_ld(site, [("Home", ""), ("Properties", "properties/"),
+                           (coll["nav_label"], canon)])]
+    if coll.get("faqs"):
+        ld.append(jsonld({
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": f["q"],
+                            "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+                           for f in coll["faqs"]],
+        }))
+    return (head(title, desc, root, extra_head="\n".join(ld))
+            + nav(site, lk, root, active="properties", solid=True)
+            + header_block + listings_block + guide_block
+            + contact_section(site) + footer(site, lk, root)
+            + whatsapp_fab(site, WA_GENERIC)
+            + "\n</body>\n</html>\n")
+
+
 def build_listings(site, listings):
     root = "../"
     lk = links(root, on_home=False)
@@ -920,6 +994,7 @@ def build_listings(site, listings):
   <span class="eyebrow reveal in">Signature Collection</span>
   <h1 class="reveal in d1">The <em>Collection.</em></h1>
   <p class="reveal in d2">Every home is personally inspected and engineer-verified — structure, title, and land assessed before it earns a place here.</p>
+  <p class="reveal in d2" style="margin-top:14px"><a href="{root}properties/commercial-plots-in-goa/" class="btn-arrow">Looking for land? See commercial plots for sale in Goa →</a></p>
 </div></section>"""
 
     listings_block = f"""
@@ -1109,13 +1184,23 @@ def build_detail(site, l, listings):
                f"{l['location']}, {l['region']}. Please share more details.")
     canon = f"properties/{l['slug']}/"
     og_img = abs_url(site, img_path("", l["slug"], l["hero_image"]))
-    prod_ld = jsonld({
-        "@context": "https://schema.org", "@type": "Residence",
+    # Most listings are homes, but land is not a Residence — calling a commercial
+    # plot one tells Google the wrong thing about the page. A listing can name
+    # its own schema type; Place is the honest fallback for land.
+    node = {
+        "@context": "https://schema.org",
+        "@type": l.get("schema_type", "Residence"),
         "name": l["name"], "url": abs_url(site, canon), "image": og_img,
         "description": l["short"],
         "address": {"@type": "PostalAddress", "addressLocality": l["location"],
                     "addressRegion": l["region"], "addressCountry": "IN"},
-    })
+    }
+    if l.get("schema_props"):
+        node["additionalProperty"] = [
+            {"@type": "PropertyValue", "name": k, "value": v}
+            for k, v in l["schema_props"].items()
+        ]
+    prod_ld = jsonld(node)
     seo = (seo_tags(site, canon, title, desc, og_img, og_type="article") + "\n" + prod_ld
            + "\n" + crumbs_ld(site, [("Home", ""), ("Properties", "properties/"),
                                      (l["name"], canon)]))
@@ -1296,10 +1381,11 @@ def build_post(site, post, posts):
             + "\n</body>\n</html>\n")
 
 
-def build_sitemap(site, listings, posts, rentals):
+def build_sitemap(site, listings, posts, rentals, collections_=()):
     # "services/" is hand-maintained rather than generated, but it still has to
     # be discoverable — it targets the Fire NOC and liaisoning searches.
     urls = ["", "properties/", "rentals/", "journal/", "services/"]
+    urls += [f"properties/{c['slug']}/" for c in collections_]
     urls += [f"properties/{l['slug']}/" for l in listings]
     urls += [f"rentals/{r['slug']}/" for r in rentals]
     urls += [f"journal/{p['slug']}/" for p in posts]
@@ -1328,6 +1414,7 @@ def main():
         data = json.load(f)
     site, listings = data["site"], data["listings"]
     rentals = data.get("rentals", [])
+    collections_ = data.get("collections", [])
     global GA_ID, GTM_ID
     GA_ID = site.get("ga_id", "")
     GTM_ID = site.get("gtm_id", "")
@@ -1339,6 +1426,11 @@ def main():
     dupes = {s for s in slugs if slugs.count(s) > 1}
     if dupes:
         sys.exit(f"Duplicate slug(s) across listings + rentals: {', '.join(sorted(dupes))}")
+
+    coll_slugs = [c["slug"] for c in collections_]
+    clash = set(coll_slugs) & set(l["slug"] for l in listings)
+    if clash:
+        sys.exit(f"Collection slug(s) collide with listings: {', '.join(sorted(clash))}")
 
     posts = []
     if os.path.exists(BLOG_FILE):
@@ -1353,6 +1445,10 @@ def main():
         write(os.path.join(ROOT_DIR, "properties", l["slug"], "index.html"),
               build_detail(site, l, listings))
 
+    for c in collections_:
+        write(os.path.join(ROOT_DIR, "properties", c["slug"], "index.html"),
+              build_collection(site, c, listings))
+
     write(os.path.join(ROOT_DIR, "rentals", "index.html"), build_rentals_index(site, rentals))
     for r in rentals:
         write(os.path.join(ROOT_DIR, "rentals", r["slug"], "index.html"),
@@ -1364,7 +1460,7 @@ def main():
             write(os.path.join(ROOT_DIR, "journal", p["slug"], "index.html"),
                   build_post(site, p, posts))
 
-    write(os.path.join(ROOT_DIR, "sitemap.xml"), build_sitemap(site, listings, posts, rentals))
+    write(os.path.join(ROOT_DIR, "sitemap.xml"), build_sitemap(site, listings, posts, rentals, collections_))
     write(os.path.join(ROOT_DIR, "robots.txt"), build_robots(site))
     print("Done.")
 

@@ -3550,6 +3550,15 @@
       "location": "Davorlim, Margao",
       "region": "South Goa",
       "collection": "Land & Development Sites",
+      "schema_type": "Place",
+      "schema_props": {
+        "Plot area": "5,000 sq m",
+        "Zoning": "Commercial",
+        "Conversion": "Sanad converted",
+        "Road frontage": "39 m",
+        "Permissible FAR": "100%",
+        "Survey number": "30/4, Davorlim Village, Salcete Taluka"
+      },
       "price_display": "Price on Request",
       "price_value": 150000000,
       "price_note": "5,000 sq m · Outright sale",
@@ -3563,7 +3572,7 @@
         "39 m Road Frontage"
       ],
       "short": "A 5,000 sq m Sanad-converted, commercial-zoned land parcel on Margao's doorstep — 39 metres of continuous frontage on a major arterial road, 100% FAR, and the depth to pair a showroom or retail block with a rear residential or mixed-use component. Offered for outright acquisition.",
-      "seo_title": "5,000 sq m Commercial Plot for Sale in Margao, Goa",
+      "seo_title": "Commercial Plot for Sale in Margao, Goa — 5,000 sq m",
       "seo_description": "Sanad-converted, commercial-zoned 5,000 sq m plot in Davorlim, Margao, with 39 m main-road frontage and 100% FAR. Suits retail or mixed use. Enquire.",
       "description": [
         "Set in Davorlim, directly within Margao city's commercial catchment, this is a rare, ready-to-develop land holding in South Goa's primary commercial hub. The plot measures roughly 39 × 129 metres — a clean 5,000 sq m rectangle — with its full 39-metre width fronting a major route, giving showroom-grade visibility rather than a side-street address, and city-adjacent demand from retail chains, showroom brands and mixed-use developers without the acquisition premium of the beach belt.",
@@ -3648,6 +3657,132 @@
         {
           "img": "survey",
           "label": "Survey Plan · Survey No. 30/4"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "slug": "commercial-plots-in-goa",
+      "nav_label": "Commercial Plots",
+      "eyebrow": "Land & Development Sites",
+      "h1": "Commercial Plots for Sale in Goa",
+      "lede": "Commercial land in Goa is bought on documents, not on views. Every plot here is checked for zoning, conversion and title by a licensed civil engineer before it reaches this page — and the full file is open to you before you commit.",
+      "seo_title": "Commercial Plots for Sale in Goa | Mindscape",
+      "seo_description": "Commercial land for sale in Goa, zoning and Sanad verified by civil engineers. Plus what to check on FAR, frontage and title before you buy a commercial plot.",
+      "include_slugs": [
+        "davorlim-commercial-plot"
+      ],
+      "body": [
+        {
+          "type": "h2",
+          "text": "What actually makes a plot \"commercial\" in Goa"
+        },
+        {
+          "type": "p",
+          "text": "Zoning decides use. A plot's permitted use comes from the **Regional Plan** and the local **Outline Development Plan**, and is confirmed in a **zoning certificate** issued by Town & Country Planning. Settlement zoning permits homes; it is commercial or mixed-use zoning that permits a showroom, retail block, office or hospitality format."
+        },
+        {
+          "type": "p",
+          "text": "A seller describing land as \"commercial\" without a TCP zoning certificate in hand is describing an intention, not a status. Ask for the certificate for that **specific survey number** — not a neighbouring plot, and not a general statement about the area."
+        },
+        {
+          "type": "h2",
+          "text": "Sanad conversion decides whether you can build at all"
+        },
+        {
+          "type": "p",
+          "text": "Agricultural land in Goa must be legally converted to non-agricultural use before anything is built on it. That conversion order is the **Sanad**. Without it there is no legal construction, whatever the zoning map shows and whatever the seller intends."
+        },
+        {
+          "type": "p",
+          "text": "Conversion is a separate process from zoning, and the two are often confused. We cover it in full in [What is a Sanad? Goa land conversion explained](/journal/what-is-a-sanad-goa-land-conversion/)."
+        },
+        {
+          "type": "quote",
+          "text": "A cheap plot is often cheap for a reason. In Goa, the zoning certificate is worth more than the view.",
+          "cite": "Mindscape Properties"
+        },
+        {
+          "type": "h2",
+          "text": "FAR — what you can actually build on it"
+        },
+        {
+          "type": "p",
+          "text": "**Floor Area Ratio** caps the total built-up area across all floors as a proportion of the plot area. At 100% FAR, a 5,000 sq m plot permits roughly 5,000 sq m of built-up space spread over its floors. FAR varies by zone, by road width and by the plot's own frontage, so confirm the figure with TCP for the exact plot before you price a project on it."
+        },
+        {
+          "type": "h2",
+          "text": "Frontage, access and depth"
+        },
+        {
+          "type": "p",
+          "text": "For commercial land the **road frontage is the asset**. Continuous frontage on an arterial road gives showroom-grade visibility that a side-street plot of the same area will never match, and it directly affects the permissible FAR in many zones."
+        },
+        {
+          "type": "p",
+          "text": "Two things to verify beyond the frontage itself: a **registered right of way or legal access road**, because a landlocked plot is very hard to build on or resell; and the plot **depth**, which decides whether the parcel can carry a commercial block in front and a separate residential or hospitality component behind."
+        },
+        {
+          "type": "h2",
+          "text": "The due-diligence file to ask for"
+        },
+        {
+          "type": "p",
+          "text": "Before any commercial plot changes hands, this is the paperwork we insist on seeing:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Title chain** — the mother deed and every transfer since, with a title search going back at least 30 years.",
+            "**Form I & XIV** — Goa's record of rights, checked for tenancy, mundkar and cultivation entries in another name.",
+            "**Survey plan** from the Directorate of Survey and Land Records, plus physical demarcation by a licensed surveyor.",
+            "**Sanad / conversion order** confirming the land is legally non-agricultural.",
+            "**TCP zoning certificate** for the specific survey number, confirming commercial or mixed use.",
+            "**Encumbrance certificate** and a litigation search, confirming no mortgage, charge or pending case.",
+            "**Mutation entries** and the latest land-revenue receipts, confirming records are current and dues are nil.",
+            "**Communidade NOC** where the land is community-owned, and a registered POA where the seller acts through one."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The longer version, covering every document and why it matters, is in [Documents to check before buying land in Goa](/journal/documents-to-check-before-buying-land-in-goa/)."
+        },
+        {
+          "type": "h2",
+          "text": "Where commercial land is worth looking"
+        },
+        {
+          "type": "p",
+          "text": "**Margao and the Salcete belt** is South Goa's commercial capital — a dense local catchment, the state's main railway junction, and demand from showroom and retail brands without the acquisition premium of the beach belt. **Porvorim and the Panjim corridor** carry the North Goa office and retail demand. **Verna** serves industrial and warehousing use, and the **Mopa airport corridor** in the north is the newer hospitality and mixed-use play."
+        },
+        {
+          "type": "cta",
+          "text": "Looking for something specific — a showroom frontage, a hospitality site, or land to develop? Tell us the format and catchment and we will source it.",
+          "href": "/#contact",
+          "label": "Tell Us What You Need"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does \"Sanad converted\" mean on a Goa land listing?",
+          "a": "It means the land has received a formal conversion order moving it from agricultural to non-agricultural use. Without a Sanad, construction on the plot is not legal, regardless of what the zoning map shows. Always ask to see the order itself rather than a seller's assurance."
+        },
+        {
+          "q": "How much can I build on a commercial plot in Goa?",
+          "a": "Permissible built-up area is set by the FAR for that zone. At 100% FAR a 5,000 sq m plot allows roughly 5,000 sq m of total built-up area across its floors. FAR varies by zone, road width and frontage, so confirm it with Town & Country Planning for the specific plot before costing a project."
+        },
+        {
+          "q": "Can an NRI buy commercial land in Goa?",
+          "a": "Under FEMA, NRIs and OCI cardholders may buy immovable property in India other than agricultural land, plantation property and farmhouses — so non-agricultural commercial land is generally permitted. Foreign nationals who are not of Indian origin need RBI approval. Confirm your own position with a qualified advisor; our [guide to buying property in Goa](/journal/buying-property-in-goa-guide/) covers the detail."
+        },
+        {
+          "q": "What documents should I check before buying a commercial plot in Goa?",
+          "a": "At minimum: the title chain and a 30-year title search, Form I & XIV, the survey plan with physical demarcation, the Sanad conversion order, the TCP zoning certificate, an encumbrance certificate with litigation search, mutation entries and current tax receipts."
+        },
+        {
+          "q": "What drives the value of a commercial plot in Goa?",
+          "a": "Road frontage and visibility, the strength of the local catchment, confirmed commercial zoning, permissible FAR, and clean convertible title. A plot that is cheap per square metre usually fails on one of these — most often zoning or conversion."
         }
       ]
     }
