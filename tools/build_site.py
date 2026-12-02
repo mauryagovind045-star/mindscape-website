@@ -173,7 +173,7 @@ def jsonld(obj):
 
 # Bump ASSET_VER whenever site.css / site.js change, so browsers re-fetch
 # them instead of serving a stale cached copy.
-ASSET_VER = "11"
+ASSET_VER = "12"
 GA_ID = ""  # GA4 Measurement ID (G-XXXXXXXXXX); set from site["ga_id"] at build time
 GTM_ID = ""  # Google Tag Manager container ID (GTM-XXXXXXX); set from site["gtm_id"] at build time
 
@@ -950,7 +950,7 @@ def build_collection(site, coll, listings):
     guide_block = f"""
 <section class="props" style="padding:0 0 90px;border-top:0"><div class="wrap">
   <div class="post-shell" style="padding-top:0">
-    <article class="post-body reveal">
+    <article class="post-body">
       {body}
       {faqs_html}
     </article>
@@ -1325,7 +1325,7 @@ def build_post(site, post, posts):
 <section class="post"><div class="wrap">
   <div class="post-hero reveal" style="background-image:url('{hero}')"></div>
   <div class="post-shell">
-    <article class="post-body reveal">
+    <article class="post-body">
       <p class="post-lede">{inline(post['excerpt'], root)}</p>
       {takeaways}
       {article}

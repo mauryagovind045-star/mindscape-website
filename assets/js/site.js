@@ -213,12 +213,17 @@ const CONTACT_EMAIL = "mindscapeproperties55@gmail.com";
     });
   }
 
-  // Scroll reveal
+  // Scroll reveal.
+  // Threshold must stay 0: a ratio-based threshold can never be met by an
+  // element taller than viewportHeight / threshold, so long articles would
+  // never reveal and stayed stuck at opacity 0. The negative bottom margin
+  // keeps the staggered feel — an element reveals once its top edge is ~80px
+  // inside the viewport, whatever its height.
   const revealEls = document.querySelectorAll(".reveal:not(.in)");
   if (revealEls.length) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.14, rootMargin: "0px 0px -40px 0px" });
+    }, { threshold: 0, rootMargin: "0px 0px -80px 0px" });
     revealEls.forEach((el) => io.observe(el));
   }
 })();
