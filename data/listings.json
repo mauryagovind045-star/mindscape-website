@@ -3659,6 +3659,248 @@
           "label": "Survey Plan · Survey No. 30/4"
         }
       ]
+    },
+    {
+      "slug": "ekant-assagao",
+      "featured": false,
+      "name": "Ekant",
+      "ref": "MP-34VASS-01",
+      "status": "New Launch",
+      "location": "Assagao",
+      "region": "North Goa",
+      "collection": "Signature Collection",
+      "price_display": "Price on Request",
+      "price_note": "3 & 4 BHK · 19 Residences",
+      "price_value": 90000000,
+      "beds_display": "3 / 4",
+      "beds_value": 4,
+      "area_display": "Dimensions on request",
+      "area_value": 0,
+      "badges": [
+        "New Launch",
+        "19 Private Residences",
+        "Private Pool & Lift"
+      ],
+      "short": "A gated enclave of just nineteen residences in Bouta Waddo, Assagao — four-bedroom villas with private pools and three-bedroom villaments, each with its own lift, set against an uninterrupted canvas of paddy fields. RERA PRGO04262495.",
+      "seo_title": "4 BHK Pool Villas in Assagao, Goa | Ekant",
+      "seo_description": "Ekant, Assagao: 19 gated residences in Bouta Waddo — 4 BHK villas with private pools and 3 BHK villaments, each with a private lift. RERA PRGO04262495.",
+      "description": [
+        "Ekant takes its name from the Sanskrit word for solitude, and the setting earns it. The enclave sits in Bouta Waddo, one of Assagao's quietest residential pockets, where leafy lanes and restored Portuguese houses give way to an uninterrupted canvas of paddy fields. A seventy-five-metre landscaped and illuminated boulevard leads in from the road, opening onto six-metre-wide internal streets — an arrival sequence that sets the tone before you reach a front door.",
+        "There are nineteen homes in all, and no more: nine villas, each with a private pool, landscaped garden and in-villa parking, and ten luxury villaments that pair the privacy of a house with the ease of an apartment, served by basement parking. Every residence has its own elevator. The architecture is heritage-inspired Goan — terracotta-tiled roofs, arched windows, stone-clad plinths and deep balconies — delivered across three low-density G+2 types: Vana and Aakash as villas, Prithvi as the villaments.",
+        "Homes are handed over fully finished, with designer modular kitchens, air conditioning in all rooms, panoramic windows and long-term system waterproofing. The land is old settlement land with a clear, marketable title acquired from the original owning family, free of Mundkar claims and independently vetted by Tier-1 legal firms in Goa, and the project carries Sanad, approved building plans, a construction licence, Directorate of Health NOC and Goa RERA registration (PRGO04262495). Pricing, dimensions and detailed floor plans are shared on enquiry, along with a site visit at a time that suits you."
+      ],
+      "feature_heading": "Why Ekant",
+      "specs": [
+        {
+          "v": "19",
+          "l": "Private Residences"
+        },
+        {
+          "v": "9",
+          "l": "Villas with Private Pools"
+        },
+        {
+          "v": "10",
+          "l": "Luxury Villaments"
+        },
+        {
+          "v": "3 & 4",
+          "l": "BHK Configurations"
+        },
+        {
+          "v": "Lift",
+          "l": "In Every Residence"
+        },
+        {
+          "v": "RERA",
+          "l": "PRGO04262495"
+        }
+      ],
+      "features": [
+        "Gated enclave of just 19 residences in Bouta Waddo, Assagao",
+        "Nine villas, each with a private pool and landscaped garden",
+        "Ten luxury villaments with dedicated basement parking",
+        "A private elevator in every residence",
+        "Low-density G+2 layout facing uninterrupted paddy fields",
+        "75-metre landscaped, illuminated entrance boulevard",
+        "Three-tier security: gated boom barrier, 24x7 guards, CCTV",
+        "100% common-area power backup and 24x7 water supply",
+        "Fully finished homes — modular kitchens, AC in all rooms",
+        "Clear, marketable title on old settlement land, with Sanad",
+        "RERA-registered: PRGO04262495"
+      ],
+      "sizes": {
+        "label": "The Three Residence Types",
+        "headline": "Nineteen homes in three distinct forms — Vana, Prithvi and Aakash.",
+        "rows": [
+          {
+            "v": "Vana",
+            "l": "Type A · Four-bedroom villas across ground, first and second floors, with private pool, elevator and garden — units 1A, 1B, 2A, 2B, 3A, 3B"
+          },
+          {
+            "v": "Prithvi",
+            "l": "Type B · Three-bedroom luxury villaments with private pool, terrace pool and basement parking — ten homes"
+          },
+          {
+            "v": "Aakash",
+            "l": "Type C · Signature villas with larger layouts, open greens, private pools and enhanced privacy — units 4A, 5A, 5B"
+          }
+        ],
+        "note": "Carpet, built-up and saleable dimensions for each type are shared on enquiry, together with the detailed floor plans for the unit you are considering."
+      },
+      "location_label": "Why Assagao",
+      "location_points": [
+        {
+          "place": "Cafés & convenience store",
+          "time": "~1 min"
+        },
+        {
+          "place": "Gunpowder, Bawri & Izumi",
+          "time": "~3 min"
+        },
+        {
+          "place": "Mapusa",
+          "time": "~11 min"
+        },
+        {
+          "place": "Vagator Beach",
+          "time": "~14 min"
+        },
+        {
+          "place": "Anjuna Beach",
+          "time": "~15 min"
+        },
+        {
+          "place": "Mopa International Airport",
+          "time": "~30 min"
+        }
+      ],
+      "location_note": "Assagao sits in the hills behind Anjuna and Vagator — a village of restored Portuguese houses, celebrated restaurants and leafy lanes, minutes from the coast yet held back from the crowds. Bouta Waddo is one of its quieter residential pockets, surrounded by luxury homes and open landscape. Drive times are indicative and to be verified by the buyer.",
+      "brokerage_note": "Floor plans, dimensions, specifications & pricing shared on enquiry.",
+      "hero_image": "pool",
+      "card_image": "exterior",
+      "gallery": [
+        {
+          "img": "pool",
+          "label": "Private Pool & Garden",
+          "wide": true
+        },
+        {
+          "img": "entrance",
+          "label": "The Arrival Gate"
+        },
+        {
+          "img": "boulevard",
+          "label": "The Landscaped Entrance Boulevard"
+        },
+        {
+          "img": "villament",
+          "label": "Prithvi · Villament Façade"
+        },
+        {
+          "img": "signature",
+          "label": "Aakash · Signature Villas"
+        },
+        {
+          "img": "living",
+          "label": "Vana · Living Room"
+        },
+        {
+          "img": "dining",
+          "label": "Vana · Dining Nook"
+        },
+        {
+          "img": "primary",
+          "label": "Vana · Master Bedroom"
+        },
+        {
+          "img": "bath",
+          "label": "Vana · Master Bathroom"
+        },
+        {
+          "img": "garden",
+          "label": "Vana · Garden & Pool"
+        },
+        {
+          "img": "courtyard",
+          "label": "Prithvi · Arrival Courtyard"
+        },
+        {
+          "img": "kitchen",
+          "label": "Prithvi · Kitchen & Dining"
+        },
+        {
+          "img": "bedroom",
+          "label": "Prithvi · Master Bedroom"
+        },
+        {
+          "img": "terrace",
+          "label": "Prithvi · Terrace Pool"
+        },
+        {
+          "img": "aerial",
+          "label": "The Enclave from Above",
+          "wide": true
+        },
+        {
+          "img": "masterplan",
+          "label": "Site Master Plan",
+          "wide": true
+        },
+        {
+          "img": "floorplan",
+          "label": "Villa Floor Plans · Ground, First & Second",
+          "wide": true
+        },
+        {
+          "img": "location",
+          "label": "Assagao's Heritage Lanes"
+        }
+      ],
+      "amenities_note": "Ekant is built around privacy rather than a long amenity list — the things that are shared are the ones that make a gated community work, and everything else belongs to your own home.",
+      "amenities": [
+        {
+          "group": "The Community",
+          "items": [
+            "Gated entry with boom barrier access control",
+            "24x7 manned security",
+            "CCTV surveillance across common areas",
+            "75-metre landscaped & illuminated entrance boulevard",
+            "6-metre-wide internal roads",
+            "100% power backup in common areas",
+            "24x7 water supply",
+            "Dedicated service infrastructure zone",
+            "Dedicated professional housekeeping team"
+          ]
+        },
+        {
+          "group": "In Every Residence",
+          "items": [
+            "Private swimming pool with deck",
+            "Private in-residence elevator",
+            "Dedicated in-residence parking",
+            "Private landscaped garden (villas & ground-floor villaments)",
+            "Dedicated EV charging provision",
+            "High-speed internet & Wi-Fi readiness",
+            "Air conditioning in all rooms",
+            "Designer modular kitchen with ventilated chimney",
+            "Purified drinking water system"
+          ]
+        },
+        {
+          "group": "Build, Title & Approvals",
+          "items": [
+            "Earthquake-resistant structural design",
+            "Long-term system waterproofing",
+            "UPVC / aluminium / wooden windows, doors & frames",
+            "Clear, marketable title on old settlement land",
+            "No Mundkar rights or third-party claims",
+            "Sanad (change of land use) & approved building plans",
+            "Construction licence & Directorate of Health NOC",
+            "Goa RERA registered: PRGO04262495"
+          ]
+        }
+      ]
     }
   ],
   "collections": [
