@@ -426,6 +426,7 @@
       "location": "Siolim",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 65000000,
       "price_note": "On Application",
@@ -550,6 +551,7 @@
       "location": "Anjuna",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 71000000,
       "price_note": "On Application",
@@ -686,6 +688,7 @@
       "location": "Aldona",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 52000000,
       "price_note": "On Application",
@@ -814,6 +817,7 @@
       "location": "Morjim",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 70000000,
       "price_note": "On Application",
@@ -946,6 +950,7 @@
       "location": "Siolim",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 250000000,
       "price_note": "On Application",
@@ -1103,6 +1108,7 @@
       "location": "Orlim",
       "region": "South Goa",
       "collection": "Wellness Residences",
+      "category": "apartment",
       "price_display": "Price on Request",
       "price_value": 9000000,
       "price_note": "On Application",
@@ -1224,6 +1230,7 @@
       "location": "Bambolim",
       "region": "North Goa",
       "collection": "Holiday Homes",
+      "category": "apartment",
       "price_display": "Price on Request",
       "price_value": 10400000,
       "price_note": "2 BHK · Possession May 2028",
@@ -1355,6 +1362,7 @@
       "location": "Marna, Siolim",
       "region": "North Goa",
       "collection": "Signature Villas",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 45000000,
       "price_note": "On Application",
@@ -1487,6 +1495,7 @@
       "location": "Vaddo, Siolim",
       "region": "North Goa",
       "collection": "Signature Villas",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 65000000,
       "price_note": "On Application",
@@ -1615,6 +1624,7 @@
       "location": "Fatrade, South Goa",
       "region": "South Goa",
       "collection": "Signature Villas",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 55000000,
       "price_note": "On Application",
@@ -1742,6 +1752,7 @@
       "location": "Alto Porvorim",
       "region": "North Goa",
       "collection": "Holiday Homes",
+      "category": "apartment",
       "price_display": "Price on Request",
       "price_value": 13285000,
       "price_note": "2 & 3 BHK · Ready to Move In",
@@ -1868,6 +1879,7 @@
       "location": "Pilerne, North Goa",
       "region": "North Goa",
       "collection": "Signature Villas",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 70000000,
       "price_note": "On Application",
@@ -1998,6 +2010,7 @@
       "location": "Gogol, Margao",
       "region": "South Goa",
       "collection": "City Residences",
+      "category": "apartment",
       "price_display": "Price on Request",
       "price_value": 14000000,
       "price_note": "On Application",
@@ -2110,6 +2123,7 @@
       "location": "Socorro",
       "region": "North Goa",
       "collection": "Spa Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 65000000,
       "price_note": "On Application",
@@ -2303,6 +2317,7 @@
       "location": "Betalbatim",
       "region": "South Goa",
       "collection": "Pool Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 35000000,
       "price_note": "On Application",
@@ -2444,6 +2459,7 @@
       "location": "Varca",
       "region": "South Goa",
       "collection": "Signature Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 60000000,
       "price_note": "On Application",
@@ -2631,6 +2647,7 @@
       "location": "Penha de França",
       "region": "North Goa",
       "collection": "Bali Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 35000000,
       "price_note": "On Application",
@@ -2804,6 +2821,7 @@
       "location": "Siolim",
       "region": "North Goa",
       "collection": "Resort Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 70000000,
       "price_note": "On Application",
@@ -3004,6 +3022,7 @@
       "location": "Tivim",
       "region": "North Goa",
       "collection": "Garden Residences",
+      "category": "apartment",
       "price_display": "₹75 Lakhs – ₹1.05 Crore",
       "price_value": 7500000,
       "price_note": "2 BHK · Two layout sizes",
@@ -3191,6 +3210,7 @@
       "location": "Socorro",
       "region": "North Goa",
       "collection": "Row Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 45000000,
       "price_note": "On Application",
@@ -3404,6 +3424,7 @@
       "location": "Olaulim",
       "region": "North Goa",
       "collection": "Pool Villa Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_value": 42500000,
       "price_note": "On Application",
@@ -3550,6 +3571,7 @@
       "location": "Davorlim, Margao",
       "region": "South Goa",
       "collection": "Land & Development Sites",
+      "category": "plot",
       "schema_type": "Place",
       "schema_props": {
         "Plot area": "5,000 sq m",
@@ -3669,6 +3691,7 @@
       "location": "Assagao",
       "region": "North Goa",
       "collection": "Signature Collection",
+      "category": "villa",
       "price_display": "Price on Request",
       "price_note": "3 & 4 BHK · 19 Residences",
       "price_value": 90000000,
@@ -3905,6 +3928,150 @@
   ],
   "collections": [
     {
+      "slug": "villas-for-sale-in-goa",
+      "nav_label": "Villas",
+      "eyebrow": "The Villa Collection",
+      "h1": "Villas for Sale in Goa",
+      "lede": "Private-pool villas, gated enclaves and independent homes across North and South Goa — every one personally inspected and engineer-verified on structure, title and land before it earns a place here.",
+      "seo_title": "Villas for Sale in Goa | Private Pool Villas | Mindscape",
+      "seo_description": "Luxury villas for sale in Goa — private-pool homes in Assagao, Siolim, Anjuna, Aldona, Socorro and South Goa. Title and structure verified by civil engineers.",
+      "include_rule": {
+        "category": "villa"
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "Independent villa, or a villa in a gated enclave?"
+        },
+        {
+          "type": "p",
+          "text": "It is the first real decision, and it changes everything that follows. An **independent villa** on its own plot gives you the land outright, freedom to extend or rebuild within the permissible FAR, and no shared rules to live by. It also means you own every problem: the compound wall, the borewell, the gate, the garden, and security when you are not in Goa."
+        },
+        {
+          "type": "p",
+          "text": "A villa inside a **gated enclave** trades a little of that freedom for infrastructure that keeps working while you are away — manned security, common-area power backup, water treatment, landscaping and a managed entrance. For a home used a few months a year, that trade is usually the right one. Most of the collection here is gated, and deliberately small: enclaves of seven, eight, nine or nineteen homes rather than hundreds."
+        },
+        {
+          "type": "h2",
+          "text": "What a pool actually commits you to"
+        },
+        {
+          "type": "p",
+          "text": "Almost every villa on this page has a private pool, and a pool is a running cost, not a one-off feature. Budget for filtration, weekly cleaning, chemicals and power — and ask, before you buy, whether the project has a maintenance contract in place or whether you will be arranging it yourself. On a rented-out villa it is a line item that materially affects net yield."
+        },
+        {
+          "type": "p",
+          "text": "Ask for the pool's structural detail too. A pool is a water-retaining structure sitting next to a building; waterproofing specification and the method used at the junction with the house are worth seeing in writing, especially on a villa with a terrace or plunge pool on an upper level."
+        },
+        {
+          "type": "h2",
+          "text": "What we check before a villa reaches this page"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Title** — the chain of ownership, and whether the seller can actually convey it",
+            "**Sanad** — that the land is legally converted to non-agricultural use",
+            "**Zoning** — that the Regional Plan and ODP permit a residence on that survey number",
+            "**Mundkar and tenancy** — that no occupancy right sits over the property",
+            "**Approved plans and construction licence** — that what is built is what was permitted",
+            "**RERA registration** — for anything under construction or newly launched",
+            "**Structure** — an on-site read of the build, by a licensed civil engineer"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "None of that replaces your own advocate's due diligence, and we would not want it to. It means the obvious problems have already been found, so your lawyer's time goes on the questions that actually matter. The full checklist is in our [Goa property due-diligence guide](/journal/goa-property-due-diligence-checklist/)."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a foreigner buy a villa in Goa?",
+          "a": "A foreign national who is not resident in India cannot buy residential property in India, and an OCI or PIO card does not by itself change that for agricultural or plantation land. Non-Resident Indians and OCI cardholders can generally buy residential property, subject to FEMA rules on funding and repatriation. This is a question for your advocate and your banker before you commit, not after."
+        },
+        {
+          "q": "Why do the villas say \"Price on Request\" instead of showing a price?",
+          "a": "Most owners and developers we work with do not want asking prices sitting on a public page, and on several of these homes the number moves with unit, floor and stage of construction. Message or call us and you will have the current price, the exact location and the payment schedule, usually the same day."
+        },
+        {
+          "q": "What does a villa in Goa cost to run?",
+          "a": "Plan for society or maintenance charges, pool upkeep, garden and housekeeping, electricity and water, annual property tax, and insurance. A caretaker or a managed-service arrangement is close to essential if the villa sits empty for months. We will give you a realistic monthly figure for any specific villa on this page."
+        },
+        {
+          "q": "Can I rent the villa out when I am not using it?",
+          "a": "Usually yes, and several of these projects are bought with that in mind — but check two things first. Confirm the society or enclave rules permit short-stay letting, and confirm the local panchayat's position on tourist accommodation. Where a project runs its own managed rental programme, we will tell you the terms."
+        }
+      ]
+    },
+    {
+      "slug": "apartments-for-sale-in-goa",
+      "nav_label": "Apartments & Flats",
+      "eyebrow": "Apartments & Villaments",
+      "h1": "Apartments & Flats for Sale in Goa",
+      "lede": "Gated, amenity-backed apartments from Porvorim and Bambolim to Tivim, Margao and the South Goa coast — lock-and-leave homes where the pool, the power backup and the security are somebody else's job.",
+      "seo_title": "Apartments & Flats for Sale in Goa | 2 & 3 BHK | Mindscape",
+      "seo_description": "2 and 3 BHK apartments for sale in Goa — RERA-registered gated projects in Porvorim, Bambolim, Tivim, Margao and South Goa, with pools and clubhouses.",
+      "include_rule": {
+        "category": "apartment"
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "Why an apartment often beats a villa as a second home"
+        },
+        {
+          "type": "p",
+          "text": "A villa is the better daydream. An apartment is frequently the better second home. It locks and leaves, the common areas keep running without you, security is continuous rather than something you arrange, and the cost of keeping it alive for the ten months you are not there is a fraction of a villa's. For a first property in Goa, or one that has to work as an investment, it is the lower-risk entry."
+        },
+        {
+          "type": "p",
+          "text": "The trade is land. You are buying an undivided share of it rather than a plot of your own, so the appreciation story rests more on the building, the location and the quality of the association than on the ground beneath it."
+        },
+        {
+          "type": "h2",
+          "text": "Carpet, built-up, saleable — read the right number"
+        },
+        {
+          "type": "p",
+          "text": "Three numbers get quoted for the same flat and only one of them is defined in law. **Carpet area** is the usable floor area within the walls, and it is what RERA requires a developer to state. **Built-up** adds the walls. **Saleable** or **super built-up** adds a share of lobbies, staircases, lifts and amenities, and it is the largest number — which is why it is the one most often used in a price-per-square-foot pitch."
+        },
+        {
+          "type": "p",
+          "text": "Compare projects on carpet area, and compare price on carpet area too. A flat sold at a lower rate per saleable square foot can easily be the more expensive home once you look at what you can actually stand in."
+        },
+        {
+          "type": "h2",
+          "text": "Check the RERA registration yourself"
+        },
+        {
+          "type": "p",
+          "text": "Every under-construction project on this page carries a Goa RERA number, and you do not have to take our word for any of it. The registration number is printed on each listing; search it on the Goa RERA portal and you can read the approved plans, the declared completion date, the promoter's track record and any complaints filed. It takes five minutes and it is the single highest-value check a buyer can run unassisted."
+        },
+        {
+          "type": "p",
+          "text": "Also confirm what you are being handed at the end: an occupancy certificate, the formation of the society or association, and the handover of common areas. A project that is quiet about those three is telling you something."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a villament?",
+          "a": "A villament is a hybrid — the privacy, volume and private outdoor space of a villa, arranged within a low-rise building and sold like an apartment. You typically get your own entrance, a private pool or terrace, and dedicated parking, while sharing the structure, the plot and the maintenance with a handful of neighbours. Ekant at Assagao is the clearest example in our collection."
+        },
+        {
+          "q": "Is a 2 BHK in Goa a sensible investment?",
+          "a": "It is the most liquid thing you can own here. A well-located 2 BHK in a gated project has the widest pool of future buyers and tenants, the lowest running cost, and the shortest time to resale. The constraints are location and the association — a good 2 BHK in a well-run building outperforms a larger flat in a badly-run one."
+        },
+        {
+          "q": "Can I get a home loan on these apartments?",
+          "a": "Generally yes, and RERA-registered projects are the easiest to finance because the documentation banks need already exists. Several of these projects are approved by specific banks, which shortens the process considerably. Ask us which lenders are already empanelled for the project you are considering."
+        },
+        {
+          "q": "What are the ongoing charges on an apartment in Goa?",
+          "a": "Monthly maintenance to the society or association covering common-area power, water, security, housekeeping and amenity upkeep; your own electricity and water; and annual property tax. Expect a one-time corpus or sinking-fund contribution at handover as well. We will give you the actual figures for any project here."
+        }
+      ]
+    },
+    {
       "slug": "commercial-plots-in-goa",
       "nav_label": "Commercial Plots",
       "eyebrow": "Land & Development Sites",
@@ -3912,6 +4079,9 @@
       "lede": "Commercial land in Goa is bought on documents, not on views. Every plot here is checked for zoning, conversion and title by a licensed civil engineer before it reaches this page — and the full file is open to you before you commit.",
       "seo_title": "Commercial Plots for Sale in Goa | Mindscape",
       "seo_description": "Commercial land for sale in Goa, zoning and Sanad verified by civil engineers. Plus what to check on FAR, frontage and title before you buy a commercial plot.",
+      "include_rule": {
+        "category": "plot"
+      },
       "include_slugs": [
         "davorlim-commercial-plot"
       ],
@@ -4025,6 +4195,133 @@
         {
           "q": "What drives the value of a commercial plot in Goa?",
           "a": "Road frontage and visibility, the strength of the local catchment, confirmed commercial zoning, permissible FAR, and clean convertible title. A plot that is cheap per square metre usually fails on one of these — most often zoning or conversion."
+        }
+      ]
+    },
+    {
+      "slug": "property-in-north-goa",
+      "nav_label": "North Goa",
+      "eyebrow": "North Goa",
+      "h1": "Property for Sale in North Goa",
+      "lede": "Assagao, Siolim, Anjuna, Aldona, Socorro, Porvorim and the villages between them — the busier, better-connected half of the state, and the one with the deepest rental market.",
+      "seo_title": "Property for Sale in North Goa | Villas & Flats | Mindscape",
+      "seo_description": "Villas and apartments for sale in North Goa — Assagao, Siolim, Anjuna, Aldona, Socorro, Porvorim and Tivim. Engineer-verified, close to Mopa airport.",
+      "include_rule": {
+        "region": "North Goa"
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "What North Goa is actually good at"
+        },
+        {
+          "type": "p",
+          "text": "Density, in the useful sense. North Goa has the restaurants, the design shops, the clinics, the international schools and the weekday life that makes a place liveable rather than merely visitable. It also has the rental demand: a well-placed home in the Assagao–Siolim–Anjuna belt is let far more easily, and for more, than an equivalent home in the south."
+        },
+        {
+          "type": "p",
+          "text": "Since **Mopa International Airport** opened at the top of the state, the northern villages have moved from being the far end of a long drive to being the close end of a short one. Assagao, Siolim and Tivim now sit roughly half an hour from an international terminal, and that single change is the clearest reason land values here have held."
+        },
+        {
+          "type": "h2",
+          "text": "The villages, briefly"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Assagao** — the most coveted address in the state; restored Portuguese houses, the restaurant belt, and prices to match",
+            "**Siolim** — space and paddy views, with Assagao and Morjim both close; the broadest choice of villas",
+            "**Anjuna & Vagator** — closest to the beach economy, busiest in season, strongest short-stay yields",
+            "**Aldona & Olaulim** — riverside and genuinely quiet; a different, slower proposition",
+            "**Socorro & Porvorim** — the practical choice; schools, hospitals, Panjim in fifteen minutes",
+            "**Tivim** — the value end of the north, with its own railway station and Mopa close by"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "What to be careful about in the north"
+        },
+        {
+          "type": "p",
+          "text": "Popularity has consequences. Construction pressure in the most desirable villages has produced projects built on land whose zoning or conversion will not bear scrutiny, and the busier the address, the more carefully the paperwork needs reading. Check the **zoning certificate for that specific survey number**, check the **Sanad**, and check whether the access road to the property is a legal right of way or a neighbour's goodwill."
+        },
+        {
+          "type": "p",
+          "text": "Weigh it against the south before you commit — we have written an honest comparison in [North Goa vs South Goa](/journal/north-goa-vs-south-goa/)."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which part of North Goa is best to buy in?",
+          "a": "It depends entirely on what the home is for. For rental yield and resale liquidity, the Assagao–Siolim–Anjuna belt. For everyday living with schools and hospitals, Porvorim and Socorro. For quiet and river views at a lower entry price, Aldona, Olaulim and Tivim. Tell us how you will actually use the house and we will narrow it to three or four options."
+        },
+        {
+          "q": "How far is North Goa from Mopa airport?",
+          "a": "Tivim is roughly 30 minutes, Assagao and Siolim around 30 to 35, Anjuna and Vagator about 40, and Porvorim around 45 to 50. Dabolim, the older airport in the south, is around 60 to 90 minutes from most northern villages. All of these are indicative and worth verifying on the day you visit."
+        },
+        {
+          "q": "Is North Goa too crowded now?",
+          "a": "The coastal strip in season, yes. The villages a few kilometres inland are a different experience entirely — Aldona, Olaulim, Moira and parts of Siolim and Tivim stay quiet year-round while keeping the north's connectivity. Most of what people mean by \"crowded\" is a two-kilometre band along the beach road."
+        }
+      ]
+    },
+    {
+      "slug": "property-in-south-goa",
+      "nav_label": "South Goa",
+      "eyebrow": "South Goa",
+      "h1": "Property for Sale in South Goa",
+      "lede": "Varca, Betalbatim, Orlim, Fatrade and Margao — wider beaches, lower density, and more house for the money than the north will give you.",
+      "seo_title": "Property for Sale in South Goa | Villas & Flats | Mindscape",
+      "seo_description": "Villas, apartments and land for sale in South Goa — Varca, Betalbatim, Orlim, Fatrade and Margao. Quieter beaches, better value, engineer-verified title.",
+      "include_rule": {
+        "region": "South Goa"
+      },
+      "body": [
+        {
+          "type": "h2",
+          "text": "The case for the south"
+        },
+        {
+          "type": "p",
+          "text": "The beaches are the ones people picture when they imagine Goa — Varca, Betalbatim, Colva, Benaulim: long, wide, flat and empty for most of the year. The density is lower, the villages are more agricultural than commercial, and the same budget buys appreciably more house or more land than it does in Assagao or Siolim."
+        },
+        {
+          "type": "p",
+          "text": "The south is also where the five-star hotel belt sits, which matters more than it sounds. It props up a steady, less seasonal visitor economy and it keeps standards of infrastructure up along the coastal strip."
+        },
+        {
+          "type": "h2",
+          "text": "And the case against"
+        },
+        {
+          "type": "p",
+          "text": "Be honest with yourself about three things. The **rental market is thinner** — shorter season, fewer tenants, lower nightly rates than the north. **Resale takes longer**, simply because fewer buyers are looking here. And **Mopa airport is far**: most northern villages are half an hour from it, while South Goa is served by Dabolim, which is close for the south but limits connections."
+        },
+        {
+          "type": "p",
+          "text": "If the home is for your own use and you value quiet, that trio of drawbacks may not touch you. If you are buying primarily as an investment, they should change the number you are willing to pay."
+        },
+        {
+          "type": "h2",
+          "text": "Land in the south"
+        },
+        {
+          "type": "p",
+          "text": "The south is where land is still genuinely available at sane prices, which is why plots are a larger part of the picture here than in the north. The rules do not change: a plot is bought on its **zoning certificate, Sanad and title**, not on its view. If you are looking at land rather than a built home, our [commercial plots page](/properties/commercial-plots-in-goa/) covers what to check, and the same logic applies to residential plots."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is South Goa cheaper than North Goa?",
+          "a": "Generally yes, and sometimes by a wide margin for comparable build quality and plot size. The discount reflects thinner rental demand, slower resale and distance from Mopa — it is not a mispricing you are getting ahead of, it is the market pricing those differences in. Judge it on whether those factors matter to how you will use the house."
+        },
+        {
+          "q": "Which airport serves South Goa?",
+          "a": "Dabolim, near Vasco, is the closer of the two and is roughly 45 minutes to an hour from most of the southern coastal villages. Mopa, at the top of the state, is typically an hour and a half or more away. Check current schedules — Mopa has taken over a growing share of international routes."
+        },
+        {
+          "q": "Are the beaches in South Goa better?",
+          "a": "They are wider, longer, flatter and far emptier, and most people who have seen both prefer them. What the south does not have is the north's density of restaurants, bars and shops within walking distance of the sand. Which is better depends on whether that density is the point of the holiday or the problem with it."
         }
       ]
     }

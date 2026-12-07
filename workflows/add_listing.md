@@ -34,6 +34,12 @@ end to end.
    - `beds_value` — highest bedroom count as a number (drives the beds filter)
    - `area_value` — built-up sq ft as a number
    - `location` — the area name (e.g. `Siolim`); becomes a filter option
+   - `category` — `villa`, `apartment` or `plot`. **Required.** This is what
+     puts the listing on the right category page and in the Properties
+     dropdown; get it wrong and the home shows up under the wrong menu item.
+     Villaments count as `villa`; studios and flats as `apartment`.
+   - `region` — `North Goa` or `South Goa`, which drives the two region
+     category pages. Spelling must match exactly.
    - `hero_image` / `card_image` / `gallery[].img` — the photo **stems** from
      step 2 (no `.jpg`, no path)
 
@@ -73,9 +79,37 @@ the `rentals` array in `data/listings.json`. To add a rental home:
 With zero rentals the grid page still builds, showing an enquiry-led
 "being curated" state — so the nav link is always safe.
 
+## Category pages & the Properties dropdown
+
+The `collections` array in `data/listings.json` drives three things at once: a
+landing page at `/properties/<slug>/`, an entry in the **Properties** nav
+dropdown, and a link in the footer. You do not wire any of those up by hand.
+
+Each collection picks its listings one of two ways:
+
+- `include_rule` — a field match, e.g. `{"category": "villa"}` or
+  `{"region": "South Goa"}`. **Prefer this.** A new listing joins the right
+  category pages automatically the moment you set its `category` and `region`.
+- `include_slugs` — an explicit list, for a hand-picked set. Both can be used
+  together; a listing matching either one appears.
+
+Other fields on a collection: `nav_label` (the short menu text), `eyebrow`,
+`h1`, `lede`, `seo_title`, `seo_description`, and optional `body` blocks and
+`faqs` for the long-form SEO copy below the grid. Set `"in_nav": false` to
+build the page but keep it out of the menu and footer.
+
+Nav and footer order follows the array order, so reorder the array to reorder
+the menu. The build **fails** if a collection matches no listings — an empty
+category page is worse than none.
+
 ## Notes & gotchas
 - The generator is deterministic — safe to re-run any time. It only writes HTML;
   it never touches your photos or data.
+- `services/index.html` is **not generated** — it is hand-maintained. If you
+  change the nav or footer in `build_site.py`, update that one file by hand to
+  match, or its menu will silently drift out of sync.
+- Changing `assets/css/site.css` or `assets/js/site.js`? Bump `ASSET_VER` in
+  `tools/build_site.py` so browsers fetch the new file instead of a cached one.
 - To **remove** a listing: delete its object from `listings.json` (and optionally
   its photo folder), then rebuild.
 - If a listing has fewer photos, just shorten its `gallery` array — the layout

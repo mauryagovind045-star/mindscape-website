@@ -173,9 +173,10 @@ def jsonld(obj):
 
 # Bump ASSET_VER whenever site.css / site.js change, so browsers re-fetch
 # them instead of serving a stale cached copy.
-ASSET_VER = "12"
+ASSET_VER = "13"
 GA_ID = ""  # GA4 Measurement ID (G-XXXXXXXXXX); set from site["ga_id"] at build time
 GTM_ID = ""  # Google Tag Manager container ID (GTM-XXXXXXX); set from site["gtm_id"] at build time
+NAV_COLLECTIONS = []  # collections shown in the Properties nav dropdown; set at build time
 
 
 def ga_snippet():
@@ -246,6 +247,20 @@ def head(title, desc, root, page_js="", extra_head=""):
 <body>{gtm_ns}"""
 
 
+def properties_nav(lk, cls):
+    """The Properties nav entry. With collections defined it becomes a dropdown
+    of categories (built from data/listings.json), otherwise a plain link."""
+    if not NAV_COLLECTIONS:
+        return f"<a href=\"{lk['properties']}\"{cls('properties')}>Properties</a>"
+    items = "".join(
+        f'\n        <a href="{lk["properties"]}{c["slug"]}/">{e(c["nav_label"])}</a>'
+        for c in NAV_COLLECTIONS)
+    return (f'<div class="nav-item"><a href="{lk["properties"]}"{cls("properties")}>Properties</a>'
+            f'<div class="drop">'
+            f'\n        <a href="{lk["properties"]}">All Properties</a>{items}'
+            f'\n      </div></div>')
+
+
 def nav(site, lk, root, active, solid=False):
     def cls(name):
         return ' class="active"' if name == active else ""
@@ -257,7 +272,7 @@ def nav(site, lk, root, active, solid=False):
       <img src="{root}assets/mindscape-logo-dark-600x200.png" alt="{e(site['name'])}" />
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="{lk['properties']}"{cls('properties')}>Properties</a>
+      {properties_nav(lk, cls)}
       <a href="{lk['rentals']}"{cls('rentals')}>Rentals</a>
       <a href="{lk['journal']}"{cls('journal')}>Journal</a>
       <div class="nav-item"><a href="{lk['services']}"{cls('services')}>Services</a><div class="drop">
@@ -356,6 +371,9 @@ def contact_section(site, property_name="", rental=False):
 
 
 def footer(site, lk, root):
+    coll_links = "".join(
+        f'\n        <a href="{root}properties/{c["slug"]}/">{e(c["nav_label"])}</a>'
+        for c in NAV_COLLECTIONS)
     return f"""
 <footer>
   <div class="wrap">
@@ -365,8 +383,7 @@ def footer(site, lk, root):
         <p>A premium boutique real estate brokerage in Panjim, Goa. Engineer-led, client-first — where luxury meets the Arabian Sea.</p>
       </div>
       <div class="foot-col"><h4>Explore</h4>
-        <a href="{lk['properties']}">Properties</a>
-        <a href="{root}properties/commercial-plots-in-goa/">Commercial Plots</a>
+        <a href="{lk['properties']}">Properties</a>{coll_links}
         <a href="{lk['rentals']}">Rentals</a>
         <a href="{lk['journal']}">Journal</a>
         <a href="{lk['services']}">Services</a>
@@ -712,6 +729,22 @@ def blog_img(root, img):
     return f"{root}assets/blog/{img}.jpg"
 
 
+def collection_listings(coll, listings):
+    """Which listings belong on a collection page, in listings order.
+
+    `include_rule` matches listing fields (e.g. {"category": "villa"} or
+    {"region": "North Goa"}) so a new listing joins its categories automatically.
+    `include_slugs` is the manual escape hatch; both may be given.
+    """
+    rule = coll.get("include_rule") or {}
+    slugs = set(coll.get("include_slugs") or [])
+    if not rule and not slugs:
+        return []
+    return [l for l in listings
+            if l["slug"] in slugs
+            or (rule and all(l.get(k) == v for k, v in rule.items()))]
+
+
 def render_block(b, root):
     t = b.get("type")
     if t == "h2":
@@ -919,7 +952,7 @@ def build_collection(site, coll, listings):
     slug = coll["slug"]
     canon = f"properties/{slug}/"
 
-    picked = [l for l in listings if l["slug"] in coll["include_slugs"]]
+    picked = collection_listings(coll, listings)
     cards = "".join(property_card(l, root, site) for l in picked)
     body = "".join(render_block(b, root) for b in coll.get("body", []))
 
@@ -987,6 +1020,9 @@ def build_listings(site, listings):
         f'<option value="{e(x.lower())}">{e(x)}</option>' for x in locs)
     bed_opts = "".join(f'<option value="{v}">{e(t)}</option>' for v, t in BED_BANDS)
     cards = "".join(property_card(l, root, site) for l in listings)
+    cat_links = "".join(
+        f'<a href="{root}properties/{c["slug"]}/">{e(c["nav_label"])}</a>'
+        for c in NAV_COLLECTIONS)
 
     header_block = f"""
 <section class="page-header"><div class="glow"></div><div class="wrap">
@@ -994,7 +1030,7 @@ def build_listings(site, listings):
   <span class="eyebrow reveal in">Signature Collection</span>
   <h1 class="reveal in d1">The <em>Collection.</em></h1>
   <p class="reveal in d2">Every home is personally inspected and engineer-verified — structure, title, and land assessed before it earns a place here.</p>
-  <p class="reveal in d2" style="margin-top:14px"><a href="{root}properties/commercial-plots-in-goa/" class="btn-arrow">Looking for land? See commercial plots for sale in Goa →</a></p>
+  <div class="cat-row reveal in d2"><span class="lbl">Browse by</span>{cat_links}</div>
 </div></section>"""
 
     listings_block = f"""
@@ -1415,9 +1451,10 @@ def main():
     site, listings = data["site"], data["listings"]
     rentals = data.get("rentals", [])
     collections_ = data.get("collections", [])
-    global GA_ID, GTM_ID
+    global GA_ID, GTM_ID, NAV_COLLECTIONS
     GA_ID = site.get("ga_id", "")
     GTM_ID = site.get("gtm_id", "")
+    NAV_COLLECTIONS = [c for c in collections_ if c.get("in_nav", True)]
     if not listings:
         sys.exit("No listings found in data/listings.json")
     # Sale + rental photos share assets/properties/<slug>/, so slugs must be
@@ -1431,6 +1468,11 @@ def main():
     clash = set(coll_slugs) & set(l["slug"] for l in listings)
     if clash:
         sys.exit(f"Collection slug(s) collide with listings: {', '.join(sorted(clash))}")
+
+    # An empty category page is worse than no category page — fail loudly.
+    empty = [c["slug"] for c in collections_ if not collection_listings(c, listings)]
+    if empty:
+        sys.exit(f"Collection(s) match no listings: {', '.join(empty)}")
 
     posts = []
     if os.path.exists(BLOG_FILE):
