@@ -1876,7 +1876,7 @@
       "name": "City of Joy",
       "ref": "MP-345PIL-01",
       "status": "New Launch",
-      "location": "Pilerne, North Goa",
+      "location": "Pilerne",
       "region": "North Goa",
       "collection": "Signature Villas",
       "category": "villa",
@@ -3911,6 +3911,244 @@
             "Sanad (change of land use) & approved building plans",
             "Construction licence & Directorate of Health NOC",
             "Goa RERA registered"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "villament-pilerne",
+      "featured": false,
+      "name": "3 BHK Villament",
+      "ref": "MP-3BVPIL-04",
+      "status": "New Launch",
+      "location": "Pilerne",
+      "region": "North Goa",
+      "collection": "Signature Collection",
+      "category": "villa",
+      "price_display": "Price on Request",
+      "price_value": 80000000,
+      "price_note": "3 BHK · Only 4 Residences",
+      "beds_display": "3",
+      "beds_value": 3,
+      "area_display": "4,306",
+      "area_value": 4306,
+      "badges": [
+        "New Launch",
+        "Two Swimming Pools",
+        "One Home Per Floor"
+      ],
+      "short": "A boutique building of just four residences in Pilerne — one three-bedroom villament to a floor, with curved balconies wrapping every level, two swimming pools, and a fully furnished handover.",
+      "seo_title": "3 BHK Villament for Sale in Pilerne, North Goa | Two Pools",
+      "seo_description": "A 3 BHK villament for sale in Pilerne, North Goa: one residence per floor in a building of only four, with two pools, a lift and a fully furnished handover. 4,306 sq ft.",
+      "description": [
+        "Four residences in a single low-rise building, and only one on each floor. There is no shared landing and no neighbour through the wall — the lift opens into your own lobby, and the home runs the full footprint of the floor, taking light and air from all four sides.",
+        "Each villament is 400 square metres built-up, a little over four thousand three hundred square feet: three bedrooms, three bathrooms and a powder room, a living room of seven by four metres, and — unusually for a home of this type — a proper 4.60 by 3.35 metre kitchen with a defined dining room beside it rather than a corner of the living space. Three balconies and a covered terrace wrap the plan, so every bedroom and the living room open to outside air. Homes are handed over fully furnished, turnkey.",
+        "Below the residences, a stilt level holds covered parking, the entrance lobby and the first of the two swimming pools. Above them, the terrace carries the second pool, its deck and two shaded sitouts, reached by the same lift. Across four households that reads as a private amenity rather than a shared facility. Floor availability, the payment schedule and the possession date are shared on enquiry, along with the plans and a site visit at a time that suits you."
+      ],
+      "feature_heading": "Why This One",
+      "specs": [
+        {
+          "v": "3",
+          "l": "Bedrooms"
+        },
+        {
+          "v": "4,306",
+          "l": "Sq Ft Built-up"
+        },
+        {
+          "v": "4",
+          "l": "Residences In All"
+        },
+        {
+          "v": "1",
+          "l": "Home Per Floor"
+        },
+        {
+          "v": "Two",
+          "l": "Swimming Pools"
+        },
+        {
+          "v": "Furnished",
+          "l": "On Handover"
+        }
+      ],
+      "features": [
+        "One villament per floor — no shared landing, no neighbour through the wall",
+        "Only four residences in the entire building",
+        "High-speed lift opening into your own private lobby",
+        "Two swimming pools — one at stilt level, one on the terrace",
+        "Terrace deck with two shaded sitouts under the open sky",
+        "Curved balconies on every level, with light from all four sides",
+        "A 4.60 × 3.35 m kitchen with a properly defined dining room beside it",
+        "Three bedrooms, three bathrooms and a powder room",
+        "Delivered fully furnished — nothing to specify, source or install",
+        "Automated entrance gate, 24/7 security and CCTV coverage",
+        "Covered stilt parking, with power-backup and solar-heater provision"
+      ],
+      "sizes": {
+        "label": "Room Dimensions",
+        "headline": "The villament as marked on the sanctioned plan.",
+        "rows": [
+          {
+            "v": "Living",
+            "l": "7.10 × 4.00 m"
+          },
+          {
+            "v": "Dining",
+            "l": "3.00 × 4.80 m"
+          },
+          {
+            "v": "Kitchen",
+            "l": "4.60 × 3.35 m"
+          },
+          {
+            "v": "Bedroom 01",
+            "l": "3.25 × 4.90 m"
+          },
+          {
+            "v": "Bedroom 02",
+            "l": "3.80 × 3.70 m"
+          },
+          {
+            "v": "Bedroom 03",
+            "l": "3.85 × 5.00 m"
+          },
+          {
+            "v": "Covered terrace",
+            "l": "4.35 × 1.80 m"
+          },
+          {
+            "v": "Balconies",
+            "l": "1.35 – 1.45 m wide"
+          }
+        ],
+        "note": "Dimensions apply to the upper ground, first and second floors. Carpet, built-up and saleable areas to be confirmed in writing; floor plans are shared on enquiry."
+      },
+      "location_label": "Why Pilerne",
+      "location_points": [
+        {
+          "place": "Mall de Goa & Porvorim",
+          "time": "Minutes east"
+        },
+        {
+          "place": "Candolim & Sinquerim Beach",
+          "time": "Minutes west"
+        },
+        {
+          "place": "Calangute & Baga",
+          "time": "Short drive"
+        },
+        {
+          "place": "Saligao, Sangolda & Arpora",
+          "time": "Nearest villages"
+        },
+        {
+          "place": "Panaji, across the Mandovi",
+          "time": "Short drive"
+        },
+        {
+          "place": "Reis Magos & Coco Beach",
+          "time": "Same radius"
+        }
+      ],
+      "location_note": "Pilerne sits in the quiet pocket behind the Calangute–Candolim belt — residential, leafy and low-rise, with the Nerul river and Reis Magos on one side and Porvorim's services on the other. Close enough to Candolim, Calangute and Sinquerim for an evening out; far enough back from them to sleep. Distances are indicative and to be verified by the buyer.",
+      "brokerage_note": "Floor availability, payment schedule, possession date & plans shared on enquiry.",
+      "hero_image": "pool",
+      "card_image": "exterior",
+      "gallery": [
+        {
+          "img": "pool",
+          "label": "The Building at Dusk",
+          "wide": true
+        },
+        {
+          "img": "exterior",
+          "label": "Four Floors, Four Residences"
+        },
+        {
+          "img": "elevation",
+          "label": "The Elevation from the Road"
+        },
+        {
+          "img": "architecture",
+          "label": "Curved Balconies on Every Level"
+        },
+        {
+          "img": "living",
+          "label": "Living Room"
+        },
+        {
+          "img": "dining",
+          "label": "The Defined Dining Room"
+        },
+        {
+          "img": "kitchen",
+          "label": "Kitchen"
+        },
+        {
+          "img": "bedroom",
+          "label": "Bedroom & Balcony"
+        },
+        {
+          "img": "balcony",
+          "label": "A Wrapped Balcony"
+        },
+        {
+          "img": "terrace",
+          "label": "The Terrace Pool & Sitouts",
+          "wide": true
+        },
+        {
+          "img": "sunset",
+          "label": "Terrace Pool at Sundown"
+        },
+        {
+          "img": "aerial",
+          "label": "The Site in Its Setting"
+        },
+        {
+          "img": "street",
+          "label": "Approach from the Lane"
+        },
+        {
+          "img": "location",
+          "label": "What Is Around It"
+        }
+      ],
+      "amenities_note": "Four households share this building, so what is shared stays genuinely private — two pools, a lift and a terrace deck between four homes rather than forty.",
+      "amenities": [
+        {
+          "group": "The Building",
+          "items": [
+            "Fully automated entrance gate",
+            "24/7 security",
+            "CCTV coverage across common areas",
+            "High-speed elevator serving every level",
+            "Entrance lobby and lift core at stilt level",
+            "Dedicated covered parking",
+            "Power backup provision"
+          ]
+        },
+        {
+          "group": "Two Pools & The Terrace",
+          "items": [
+            "Stilt-level swimming pool off the entrance court",
+            "Terrace swimming pool with deck",
+            "Two shaded terrace sitouts",
+            "Terrace reached by the same lift",
+            "Solar heater provision"
+          ]
+        },
+        {
+          "group": "Inside Each Villament",
+          "items": [
+            "Three bedrooms, three bathrooms and a powder room",
+            "Private lift lobby on your own floor",
+            "Three balconies plus a covered terrace",
+            "Kitchen of 4.60 × 3.35 m with a defined dining room",
+            "Living room of 7.10 × 4.00 m",
+            "Light and cross-ventilation on all four sides",
+            "Fully furnished handover — furniture and fit-out included"
           ]
         }
       ]
